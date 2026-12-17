@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muhammad Aiman Amsyar | Career e-portfolio</title>
+<style>
+:root{--bg:#eef1f5;--panel:#fff;--ink:#14233a;--mute:#566478;--rule:#d5dce5;--acc:#1f5fbf;--tint:#e9eff7;--slot:#f7f9fc;--g1:#2f7d4f;--g2:#a8660a;--g3:#b3261e}
+@media(prefers-color-scheme:dark){:root{--bg:#0d141d;--panel:#141e2b;--ink:#e6edf5;--mute:#9fb0c3;--rule:#2a3a4d;--acc:#8ab8ff;--tint:#1a2636;--slot:#101a26;--g1:#6fcf97;--g2:#f2b45a;--g3:#ff8b84}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc)}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85em}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.wrap{display:grid;grid-template-columns:13rem minmax(0,1fr);gap:2rem;max-width:76rem;margin:0 auto;padding:0 1.25rem}
+nav{position:sticky;top:0;align-self:start;padding:2rem 0}
+nav ul{list-style:none;margin:0;padding:0;border-left:2px solid var(--rule)}
+nav li{max-width:none}
+nav a{display:block;padding:.35rem .9rem;margin-left:-2px;border-left:2px solid transparent;text-decoration:none;color:var(--mute)}
+nav a:hover{color:var(--ink);border-left-color:var(--acc)}
+nav b{display:inline-block;width:1.4rem;color:var(--acc)}
+.col{padding:2rem 0 3rem;min-width:0}
+h1,h2,h3{font-family:"Iowan Old Style",Georgia,serif;line-height:1.25}
+h1{font-size:2.1rem;margin:0 0 .5rem}
+.lead{font-size:1.1rem;max-width:42rem;margin:0 0 1rem}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:.75rem;margin:1rem 0}
+.facts div{border-top:2px solid var(--ink);padding-top:.4rem}
+.facts dt{font-size:.85rem;color:var(--mute)}
+.facts dd{margin:0;font-weight:600}
+.route{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0;margin:.5rem 0 1.5rem}
+.route li{flex:1 1 13rem;max-width:none;border-left:4px solid var(--acc);padding:.3rem .8rem;background:var(--tint)}
+section{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:1.5rem 1.75rem;margin:0 0 1.5rem;scroll-margin-top:1rem}
+h2{display:flex;gap:.75rem;align-items:center;font-size:1.45rem;margin:0 0 1rem;padding-bottom:.7rem;border-bottom:1px solid var(--rule)}
+.k{flex:none;width:1.9rem;height:1.9rem;display:inline-grid;place-items:center;border-radius:3px;background:var(--ink);color:var(--panel);font:600 1rem system-ui,sans-serif}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p,li{max-width:46rem}
+.note{color:var(--mute)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:44rem;font-size:.92rem}
+th,td{padding:.6rem .7rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
+th{background:var(--tint);font-weight:600}
+.gap{display:inline-block;padding:0 .55rem;border:1px solid currentColor;border-radius:3px;font-size:.82rem;font-weight:600}
+.g1{color:var(--g1)}.g2{color:var(--g2)}.g3{color:var(--g3)}
+.row{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:.25rem 1rem;padding:.7rem 0;border-top:1px solid var(--rule)}
+.row span{font-weight:600;color:var(--mute)}
+.row p{margin:0}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(16rem,1fr));gap:1rem}
+.slot{margin:0;border:2px dashed var(--rule);border-radius:6px;background:var(--slot);min-height:9rem;display:flex;flex-direction:column;justify-content:center;padding:.75rem;text-align:center;color:var(--mute);font-size:.88rem}
+.slot code{margin-top:.4rem;word-break:break-all}
+.slot.has{border:1px solid var(--rule);padding:0;min-height:0;background:var(--panel);text-align:left;justify-content:flex-start}
+.slot.has code{display:none}
+.slot.has figcaption{padding:.5rem .75rem}
+.slot img{width:100%;height:auto;display:block;border-radius:5px 5px 0 0}
+.write{border:2px dashed var(--rule);border-radius:6px;background:var(--slot);padding:.9rem 1rem;color:var(--mute);margin:.4rem 0 1rem}
+footer{color:var(--mute);font-size:.9rem}
+@media(max-width:60rem){.wrap{display:block;padding:0 1rem}nav{margin:0 -1rem;padding:0;background:var(--bg);border-bottom:1px solid var(--rule);z-index:5}nav ul{display:flex;overflow-x:auto;border:0;padding:.4rem 1rem}nav a{white-space:nowrap;border:0;margin:0;padding:.3rem .6rem}nav b{width:auto;margin-right:.3rem}section{padding:1.1rem}.col{padding-top:1rem}}
+@media(max-width:40rem){.row{grid-template-columns:1fr}}
+@media print{nav{display:none}.wrap{display:block}.slot,tr{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Sections"><ul><li><a href="#a"><b>a</b>About me</a></li><li><a href="#b"><b>b</b>Careers</a></li><li><a href="#c"><b>c</b>Selected career</a></li><li><a href="#d"><b>d</b>Future</a></li><li><a href="#e"><b>e</b>Skills gaps</a></li><li><a href="#f"><b>f</b>Plan</a></li><li><a href="#g"><b>g</b>Reflection</a></li><li><a href="#h"><b>h</b>Evidence</a></li></ul></nav>
+<div class="col">
+<header>
+<h1>Muhammad Aiman Amsyar bin Amirul Azam</h1>
+<p class="lead">Third-year Computer Science (Software Development) student at UniSZA, aiming to become a security-focused Solution Architect.</p>
+<dl class="facts"><div><dt>University</dt><dd>UniSZA</dd></div><div><dt>Programme</dt><dd>BCS (Software Development), Honours</dd></div><div><dt>Status</dt><dd>Semester 5</dd></div><div><dt>Graduation</dt><dd>November 2027</dd></div></dl>
+<p class="note">CSA30203 Special Topics in Computer Network Security: Individual E-Portfolio. My route to Solution Architect:</p>
+<ol class="route"><li><strong>Secure software developer</strong><br>First job, about 2028 to 2031</li><li><strong>Cloud security engineer</strong><br>About 2031 to 2034</li><li><strong>Security-focused Solution Architect</strong><br>Mid-2030s</li></ol>
+</header>
+<main>
+
+<section id="a">
+<h2><span class="k">a</span>Academic background, interests and career direction</h2>
+<p>I'm a third-year Bachelor of Computer Science (Software Development) with Honours student at Universiti Sultan Zainal Abidin (UniSZA). I'm in Semester 5 and expect to graduate in November 2027. I enjoy building software, and Object-Oriented Programming is my favourite subject. Other relevant courses: Advanced Database, Database, Artificial Intelligence, Web Application Development, Mobile Application Framework and Operating Systems.</p>
+<p><strong>Technical skills:</strong> Java and SQL (advanced); Python, PHP, HTML, CSS and VS Code (intermediate). <strong>Personal skills:</strong> teamwork, communication, leadership, organisation, working under pressure, problem solving and critical thinking. I was Secretary II of the Persatuan Mahasiswa Fakulti Informatik dan Komputeran (PMFIK) in the 2025/2026 session, helping organise faculty and community programmes.</p>
+<h3>Projects</h3>
+<ul>
+<li><strong>Mobile Gym Facility Booking System</strong> (Android Studio, Firebase). Designed to support 500+ simultaneous users; this is a design target and not yet load-tested. I was the developer and project manager of a four-person team. Grade A in Mobile Application Framework.</li>
+<li><strong>Mobile Classroom Booking System</strong> (VS Code, SQL, MySQL). I was the developer. Grade A in Software Developer Workshop.</li>
+<li><strong>Final-year project (in progress):</strong> an adaptive web-based tutor for Congkak and Dam Haji using Bayesian Knowledge Tracing with game-informed guess parameters (HTML, PHP, Python, SQL, MySQL).</li>
+</ul>
+<p><strong>Work I enjoy:</strong> building things. <strong>Initial aspiration:</strong> Solution Architect, reached through a security-focused route.</p>
+<h3>Evidence</h3><div class="slots" data-slots="a-gym-app:Gym Booking System screenshot|a-classroom-app:Classroom Booking System screenshot|a-fyp:Final-year project screenshot|a-pmfik:PMFIK role evidence"></div></section>
+
+<section id="b">
+<h2><span class="k">b</span>Career exploration</h2>
+<p class="note">Based on Malaysian job ads and certification pages listed in (h).</p>
+<div class="scroll"><table>
+<tr><th></th><th>Secure Software Developer</th><th>Cloud Security Engineer</th><th>Security-focused Solution Architect</th></tr>
+<tr><th>Job titles</th><td>Software Engineer (security-focused), growing into Application Security or DevSecOps Engineer</td><td>Cloud Security Engineer (I/II), Cloud Security Specialist</td><td>Solution Architect, Security Architect, Cybersecurity Solution Architect</td></tr>
+<tr><th>Main responsibilities</th><td>Build features and APIs, apply secure coding, patch vulnerabilities, add security checks to CI/CD</td><td>Design and improve cloud security controls, identity architecture and guardrails; review architecture blueprints</td><td>Own reference architectures, approve designs before build, build in security, define data flows and APIs, secure network and database access</td></tr>
+<tr><th>Technical skills</th><td>Java/Spring Boot, SQL, REST APIs, Git, Jenkins/GitLab, OWASP Top 10, threat modelling, SAST</td><td>AWS/Azure/GCP, IAM, cloud networking, posture tools such as Prisma Cloud and AWS Security Hub</td><td>Cloud architecture, API and data design, secure SDLC, threat modelling, IAM, Zero Trust, network security</td></tr>
+<tr><th>Personal skills</th><td>Problem solving, working under pressure, communication, teamwork</td><td>Stakeholder communication, analytical thinking</td><td>Stakeholder management, technical communication, mentoring, presenting</td></tr>
+<tr><th>Qualifications and certifications</th><td>Bachelor's in CS/SE; Security+; later CSSLP (three years' experience with a degree)</td><td>AWS Security Specialty, Microsoft SC-500 (replaced AZ-500), CCSP</td><td>AWS Solutions Architect Associate then Professional; TOGAF; SABSA or CISSP later</td></tr>
+<tr><th>Industries</th><td>Cybersecurity vendors, crypto and fintech, enterprise software</td><td>Financial services, system integrators, shared services</td><td>Customer-experience services, cloud vendors, security integrators, oil and gas</td></tr>
+<tr><th>Career progression</th><td>Engineer, Senior, AppSec or DevSecOps, Lead AppSec</td><td>Cloud engineer, Cloud Security Engineer, Senior, Cloud and Security Architect</td><td>Developer, Tech Lead, Solution Architect, Senior or Lead, Enterprise Architect (typically 5 to 10 years)</td></tr>
+</table></div>
+<h3>Evidence</h3><div class="slots" data-slots="b-ssd-1:Job ad, Secure Software Developer|b-ssd-2:Job ad, Secure Software Developer|b-cse-1:Job ad, Cloud Security Engineer|b-cse-2:Job ad, Cloud Security Engineer|b-sa-1:Job ad, Solution Architect|b-sa-2:Job ad, Solution Architect"></div></section>
+
+<section id="c">
+<h2><span class="k">c</span>My selected career and its relevance to network security</h2>
+<p><strong>Selected career:</strong> Security-focused Solution Architect. It is a broader computing career with clear network and security responsibilities, as the brief allows.</p>
+<h3>Why I chose it</h3>
+<p>I've always been curious about how architects work and what they actually do. The role sits where technology, business needs and people meet: you turn a messy real-world problem into a workable system design, seeing the big picture while still understanding the technical details that make it hold up. As project manager of the gym-booking team, I kept the whole system aligned with its requirements while we built it. I chose Firebase for that app because it was faster to build and needed no server to set up. Choosing a backend and accepting its trade-offs is the kind of decision I want to make well as an architect.</p>
+<h3>Fit with my interests and degree</h3>
+<p>I prefer building things, and architecture is the next step up: deciding how the parts fit together and where they could fail. OOP gives me design principles. Database and Advanced Database give me data design. Web Application Development and Mobile Application Framework give me client-server communication and APIs. Operating Systems gives me how access and resources are controlled. AI and my final-year project show that modern systems now include AI components that need protecting.</p>
+<h3>Where network security appears in the role</h3>
+<ul>
+<li><strong>How clients talk to services:</strong> encrypted channels (TLS/HTTPS), API rate limiting, input validation.</li>
+<li><strong>Who can reach what:</strong> authentication, authorisation, IAM, least privilege, Zero Trust.</li>
+<li><strong>Where systems sit:</strong> network zones, keeping databases off the public internet, firewalls and WAF, DDoS protection.</li>
+<li><strong>Protecting data:</strong> encryption in transit and at rest; PDPA and ISO 27001 alignment.</li>
+<li><strong>Protecting the application:</strong> OWASP Top 10, secure SDLC, security testing in CI/CD.</li>
+</ul>
+<h3>Security responsibilities I would carry</h3>
+<p>Threat modelling (for example STRIDE) at design time, defining security requirements, acting as the design gate before build, choosing controls, recording decisions, mentoring developers, and aligning designs with regulation such as the PDPA.</p>
+<h3>Why a staged route</h3>
+<p>One Kuala Lumpur Solution Architect ad asks for 8+ years in software engineering, including 3+ as an architect. So I'm planning the route at the top of this page instead of expecting to start as an architect.</p>
+<h3>Evidence</h3><div class="slots" data-slots="c-ad-network:Job ad showing network security duties|c-ad-architect:Job ad showing architect responsibilities"></div></section>
+
+<section id="d">
+<h2><span class="k">d</span>Future prospects and emerging developments</h2>
+<h3>1. Artificial intelligence</h3>
+<div class="row"><span>What is happening</span><p>OWASP's latest LLM Top 10 keeps prompt injection first and moves excessive agency up to third as AI agents start calling APIs and running code. Malaysian architect ads already ask for AI security: The Access Group (29 Oct 2026), Appspace (27 Aug 2026) and Avanade (27 Nov 2026).</p></div>
+<div class="row"><span>How it may change my career</span><p>architects will design the access paths around AI components: what data a model can reach and which APIs an agent may call, with whose permissions. OWASP advises enforcing authorisation outside the model.</p></div>
+<div class="row"><span>Skills I will need</span><p>threat modelling for LLM and agent systems, least-privilege API access, network and data-flow boundaries for AI services, AI governance basics.</p></div>
+<h3>2. Zero Trust and identity-centric security</h3>
+<div class="row"><span>What is happening</span><p>PwC Malaysia reports that attackers increasingly sign in with trusted identities instead of breaking in, and recommends continuous verification, least privilege, segmentation and MFA. NACSA's chief executive describes digital identity as central to national cyber defence.</p></div>
+<div class="row"><span>How it may change my career</span><p>the network edge matters less than who or what is calling a service. I expect to design identity first, then segment the network so a stolen identity cannot move freely.</p></div>
+<div class="row"><span>Skills I will need</span><p>IAM and single sign-on (OAuth 2.0, OpenID Connect), MFA, role-based access, micro-segmentation, service-to-service authentication, NIST SP 800-207.</p></div>
+<h3>3. Privacy and cyber-security regulation in Malaysia</h3>
+<div class="row"><span>What is happening</span><p>the PDPA amendments gave data processors direct security duties and raised penalties from 1 April 2025, then added mandatory breach notification, DPO appointment and data portability from 1 June 2025. The Cyber Security Act 2024 has been in force since 26 August 2024: critical-infrastructure entities must run yearly risk assessments, be audited at least every two years and report incidents, and cyber security service providers need a licence. NACSA also asks critical entities to prepare software and cryptographic bills of materials.</p></div>
+<div class="row"><span>How it may change my career</span><p>compliance becomes a design input: logging and detection that supports breach notification, minimised and encrypted personal data, and documented dependencies.</p></div>
+<div class="row"><span>Skills I will need</span><p>PDPA principles and privacy by design, incident-response and logging design, ISO 27001 basics, SBOM tooling, reading regulator codes of practice.</p></div>
+<h3>4. Post-quantum cryptography</h3>
+<div class="row"><span>What is happening</span><p>NACSA published the MyKriptografi Action Plan 2026 to 2030, a National PQC Migration Plan and testing sandbox launched on 9 July 2026, and Malaysia ranked Tier 1 for PQC readiness in ASEAN. Critical entities must inventory cryptographic assets and plan migration, with 2030 as the national target.</p></div>
+<div class="row"><span>How it may change my career</span><p>architects choose TLS, key-management and signature approaches, so I need crypto-agility: knowing where public-key cryptography is used and being able to swap algorithms without redesigning the system.</p></div>
+<div class="row"><span>Skills I will need</span><p>TLS and PKI fundamentals, key management, cryptographic inventory, NIST's post-quantum standards.</p></div>
+<h3>Evidence</h3><div class="slots" data-slots="d-ai:Job ad or source on AI security|d-regulation:Source on PDPA or Cyber Security Act|d-pqc:Source on post-quantum cryptography"></div></section>
+
+<section id="e">
+<h2><span class="k">e</span>My transferable skills and competency gaps</h2>
+<div class="scroll"><table>
+<tr><th>Career requirement</th><th>My current capability</th><th>Evidence</th><th>Gap</th><th>Improvement needed</th></tr>
+<tr><td>Programming (Java/Spring Boot, Python)</td><td>Java advanced, Python intermediate</td><td>Gym, Classroom and final-year projects</td><td><span class="gap g1">Minor</span></td><td>Build a Spring Boot REST API; practise secure coding in Java</td></tr>
+<tr><td>Databases, web and mobile development</td><td>SQL advanced; HTML, CSS, PHP intermediate; Android with Firebase</td><td>Same three projects; Advanced Database course</td><td><span class="gap g1">Minor</span></td><td>Database security: least-privilege accounts, parameterised queries</td></tr>
+<tr><td>Secure coding and threat modelling (OWASP Top 10, STRIDE)</td><td>Basic: login, roles, password handling, input validation (self-reported; HTTPS to verify)</td><td>Projects, not yet independently tested</td><td><span class="gap g2">Moderate</span></td><td>Web Security Academy labs; security review and threat model of my final-year project</td></tr>
+<tr><td>Networking fundamentals (TCP/IP, DNS, HTTP, TLS, firewalls, segmentation)</td><td>Beginner: this module is my first networking course</td><td>CSA30203; no earlier course or certificate</td><td><span class="gap g3">Major</span></td><td>Networking Basics course; Packet Tracer and Wireshark labs</td></tr>
+<tr><td>Cloud platforms and cloud networking (AWS/Azure, IAM, VPC)</td><td>Beginner: only Firebase</td><td>Gym app</td><td><span class="gap g3">Major</span></td><td>AWS Cloud Practitioner; small VPC-based project</td></tr>
+<tr><td>Identity and access (OAuth 2.0/OIDC, MFA, RBAC)</td><td>Basic login and roles</td><td>Projects</td><td><span class="gap g2">Moderate</span></td><td>Add OpenID Connect login; study IAM policy design</td></tr>
+<tr><td>Git, GitHub and CI/CD</td><td>Beginner: first time on GitHub</td><td>This portfolio</td><td><span class="gap g2">Moderate</span></td><td>Move all projects to GitHub; add automated security checks with GitHub Actions</td></tr>
+<tr><td>Architecture documentation (diagrams, decision records)</td><td>Developing: designed three systems, no formal documentation</td><td>Projects</td><td><span class="gap g2">Moderate</span></td><td>Document the final-year project with diagrams, data flows and decision records</td></tr>
+<tr><td>Security credentials</td><td>None yet</td><td>None</td><td><span class="gap g3">Major</span></td><td>ISC2 CC now; Security+ later</td></tr>
+<tr><td>Teamwork, leadership, communication, organisation</td><td>Strong</td><td>Project manager of a four-person team; Secretary II of PMFIK (2025/2026)</td><td><span class="gap g1">Minor</span></td><td>Practise presenting technical designs to non-technical audiences</td></tr>
+</table></div>
+<h3>Evidence</h3><div class="slots" data-slots="e-github:GitHub repositories of my projects|e-results:Course results or transcript"></div></section>
+
+<section id="f">
+<h2><span class="k">f</span>My personal career development plan</h2>
+<p class="note">Assumes about 6 hours a week of study and about US$300 for exams before graduation (Cloud Practitioner US$100, ISC2 CC US$199). Dates will shift once my industrial training dates are known.</p>
+<div class="scroll"><table>
+<tr><th>Goal</th><th>Action</th><th>Expected evidence</th><th>Timeline</th></tr>
+<tr><td>Publish proof of my work</td><td>Publish this portfolio; upload the three projects with READMEs (architecture diagram, setup, security notes) after removing passwords and keys</td><td>Live site, three repos (final-year project private until submission)</td><td>Dec 2026</td></tr>
+<tr><td>Close the networking gap</td><td>Finish Cisco's free Networking Basics (about 22 hours); write up four Packet Tracer or Wireshark labs</td><td>Cisco badge, four lab write-ups</td><td>Jan to Feb 2027</td></tr>
+<tr><td>Find and fix web flaws</td><td>PortSwigger Web Security Academy (free): SQL injection, XSS, authentication, access control; about 30 labs, lab environments only</td><td>Progress screenshots, short write-ups</td><td>Feb to Apr 2027</td></tr>
+<tr><td>Make my final-year project the proof</td><td>OWASP Top 10 review: fix SQL injection, XSS, session handling and password hashing; test on a deployment with HTTPS; write a threat model (data-flow diagram, trust boundaries, STRIDE)</td><td>Before/after findings table, threat model, commit history</td><td>Mar to May 2027</td></tr>
+<tr><td>Cloud literacy</td><td>Free AWS Skill Builder prep, then sit Cloud Practitioner (US$100)</td><td>Certificate (valid three years)</td><td>By Jun 2027</td></tr>
+<tr><td>Practical experience</td><td>Apply for industrial training in a software, cloud or security team; log security tasks; ask my supervisor for a reference</td><td>Placement letter, logbook, reference</td><td>Apply now; placement per UniSZA schedule</td></tr>
+<tr><td>Cloud network security in practice</td><td>Build and document a small three-tier AWS app: public web tier, private database, security groups, least-privilege IAM, budget alarm; tear it down afterwards</td><td>Diagram, README, configuration screenshots</td><td>Jun to Aug 2027</td></tr>
+<tr><td>Security credential</td><td>Study and sit ISC2 CC (US$199); Security+ (US$439) after graduation or with employer support</td><td>CC certificate</td><td>By Aug 2027</td></tr>
+<tr><td>Architecture documentation</td><td>Document the final-year project: context and container diagrams, deployment diagram with network zones, three decision records; present to my supervisor or at a PMFIK event</td><td>Docs in the repo, slides</td><td>Jun to Sep 2027</td></tr>
+<tr><td>Professional activity</td><td>Enter one student CTF (SunCTF and IBOH ran in 2025 and 2026; check 2027 dates)</td><td>Participation certificate, short write-up</td><td>Sep to Nov 2027</td></tr>
+<tr><td>Job-ready at graduation</td><td>Update portfolio and CV; apply for graduate roles at security-focused software firms</td><td>CV, applications</td><td>Sep to Nov 2027</td></tr>
+</table></div>
+<h3>Beyond graduation</h3>
+<ul>
+<li><strong>About 2028 to 2031, secure software developer:</strong> build a secure-coding track record, sit AWS Solutions Architect Associate, take Security+ if an employer supports it.</li>
+<li><strong>About 2031 to 2034, cloud security engineer:</strong> AWS Security Specialty or Microsoft SC-500, and CSSLP once I meet its experience rule.</li>
+<li><strong>Mid-2030s, security-focused architect:</strong> ads ask for 8+ years in total and prefer credentials such as CISSP, CCSP, CISM, SABSA or an Azure architect certificate, with TOGAF as a bonus.</li>
+</ul>
+<h3>Evidence</h3><div class="slots" data-slots="f-networking:Networking Basics badge, when done|f-lab:Lab write-up or Web Security Academy progress|f-cert:Certificate, when earned"></div></section>
+
+<section id="g">
+<h2><span class="k">g</span>Personal reflection</h2><p class="note">Write each answer in your own words (3 to 5 sentences) and replace the grey box with your text.</p><h3>What did I learn about a Solution Architect career?</h3><div class="write">Write your answer here.</div><h3>How has my understanding of network security changed?</h3><div class="write">Write your answer here.</div><h3>Which of my existing skills could help me enter this career?</h3><div class="write">Write your answer here.</div><h3>What is my most important competency gap?</h3><div class="write">Write your answer here.</div><h3>What is the first action I am personally committed to taking?</h3><div class="write">Write your answer here.</div>
+</section>
+
+<section id="h">
+<h2><span class="k">h</span>Supporting evidence and references</h2>
+<h3>How to add evidence</h3><p>Save each screenshot in a folder called <code>evidence</code> next to <code>index.html</code>, using the file name shown in its grey box (png, jpg or webp). It appears here automatically. Show the URL and date in job-ad screenshots, and hide personal details such as IC number, phone and address.</p><p class="note">Job ads accessed December 2026. A full reference list will be added after the links are verified.</p>
+<h3>Secure Software Developer</h3>
+<ul>
+<li><a href="https://apply.workable.com/insidersecurity/jobs/view/92A106F64F.md">InsiderSecurity, Software Engineer</a> (Kuala Lumpur, 22 May 2025)</li>
+<li><a href="https://www.3ds.com/careers/jobs/software-engineer-platform-dev-548607">Dassault Systèmes, Software Engineer (Platform Development)</a> (Petaling Jaya, about Jun 2026)</li>
+<li><a href="https://jobs.dragonfly.xyz/companies/bybit/jobs/100747363-security-software-engineer-devsecops">Bybit, Security Software Engineer (DevSecOps)</a> (Kuala Lumpur, 25 Nov 2026)</li>
+</ul>
+<h3>Cloud Security Engineer</h3>
+<ul>
+<li><a href="https://jobs.morganphilips.com/en-my/cloud-security-engineer-kuala-lumpur-149073">Morgan Philips, Cloud Security Engineer</a> (Kuala Lumpur)</li>
+<li><a href="https://careers-page.com/weshine-2/job/5W9X4645">Weshine, Cloud Security Engineer II</a> (Kuala Lumpur)</li>
+</ul>
+<h3>Security-focused Solution Architect</h3>
+<ul>
+<li><a href="https://careerseng-teleperformance.icims.com/jobs/89437/solution-architect---eng---kl/job">Teleperformance, Solution Architect (Eng)</a> (Kuala Lumpur, 30 Sep 2026)</li>
+<li><a href="https://apply.workable.com/teleport-careers/jobs/view/7F5F714877.md">Teleport, Security Architect</a> (Kuala Lumpur, 22 Jul 2026)</li>
+<li><a href="https://www.robertwalters.com.my/techtransformation/jobs/cybersecurityinformationsecurity/1896189-cybersecurity-solution-architect.html">Robert Walters, Cybersecurity Solution Architect</a> (Kuala Lumpur)</li>
+<li><a href="https://amazon.jobs/jobs/2811454">AWS, Senior Security Solutions Architect (ASEAN)</a> (Malaysia)</li>
+</ul>
+<h3>Future prospects</h3>
+<ul>
+<li><a href="https://careers.ta.com/companies/the-access-group/jobs/98378454-product-security-architect">The Access Group, Product Security Architect</a> (29 Oct 2026)</li>
+<li><a href="https://portfoliojobs.llrpartners.com/companies/appspace-2/jobs/91350873-security-architect">Appspace, Security Architect</a> (27 Aug 2026)</li>
+<li><a href="https://www.shecodes.io/jobs/trust-architect-avanade-e4a6a4">Avanade, Trust Architect</a> (27 Nov 2026)</li>
+<li><a href="https://www.pwc.com/my/en/perspective/digital/260515-new-shape-of-cyber-threat-risk-malaysia-ai-quantum-trust.html">PwC Malaysia, AI, quantum and trust: a new shape of cyber risk in Malaysia</a> (15 May 2026)</li>
+</ul>
+<h3>Profile and certificates</h3><div class="slots" data-slots="h-cv:CV|h-linkedin:LinkedIn profile|h-certs:Certificates"></div></section>
+
+</main>
+<footer>Drafted with AI assistance (Claude, by Anthropic) from facts I supplied. I reviewed and edited the content. Last updated December 2026.</footer>
+</div>
+</div>
+<script>
+document.querySelectorAll('.slots').forEach(g=>{g.dataset.slots.split('|').forEach(p=>{const j=p.indexOf(':'),k=p.slice(0,j),c=p.slice(j+1),f=document.createElement('figure'),x=['png','jpg','jpeg','webp'];f.className='slot';f.innerHTML='<figcaption></figcaption><code></code>';f.firstChild.textContent=c;f.lastChild.textContent='evidence/'+k+'.png';g.append(f);let n=0;const i=new Image();i.alt=c;i.onload=()=>{f.classList.add('has');f.prepend(i)};i.onerror=()=>{if(++n<x.length)i.src='evidence/'+k+'.'+x[n]};i.src='evidence/'+k+'.'+x[0]})});
+</script>
+</body>
+</html>
