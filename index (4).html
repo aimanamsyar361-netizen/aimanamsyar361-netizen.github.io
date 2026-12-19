@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>081465 | Career E-Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Public+Sans:wght@400;600&display=swap">
+<style>
+:root{--bg:#eef1f5;--panel:#fff;--ink:#14233a;--mute:#566478;--rule:#d5dce5;--acc:#1f5fbf;--tint:#e9eff7;--slot:#f7f9fc;--g1:#2f7d4f;--g2:#a8660a;--g3:#b3261e}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d141d;--panel:#141e2b;--ink:#e6edf5;--mute:#9fb0c3;--rule:#2a3a4d;--acc:#8ab8ff;--tint:#1a2636;--slot:#101a26;--g1:#6fcf97;--g2:#f2b45a;--g3:#ff8b84}}:root[data-theme=dark]{--bg:#0d141d;--panel:#141e2b;--ink:#e6edf5;--mute:#9fb0c3;--rule:#2a3a4d;--acc:#8ab8ff;--tint:#1a2636;--slot:#101a26;--g1:#6fcf97;--g2:#f2b45a;--g3:#ff8b84}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc)}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85em}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.wrap{display:grid;grid-template-columns:13rem minmax(0,1fr);gap:2rem;max-width:76rem;margin:0 auto;padding:0 1.25rem}
+nav{position:sticky;top:0;align-self:start;padding:2rem 0}
+nav ul{list-style:none;margin:0;padding:0;border-left:2px solid var(--rule)}
+nav li{max-width:none}
+nav a{display:block;padding:.35rem .9rem;margin-left:-2px;border-left:2px solid transparent;text-decoration:none;color:var(--mute)}
+nav a:hover{color:var(--ink);border-left-color:var(--acc)}
+nav b{display:inline-block;width:1.4rem;color:var(--acc)}
+.col{padding:2rem 0 3rem;min-width:0}
+h1,h2,h3{line-height:1.25}
+h1{font-size:2.1rem;margin:0 0 .5rem}
+.lead{font-size:1.1rem;max-width:42rem;margin:0 0 1rem}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:.75rem;margin:1rem 0}
+.facts div{border-top:2px solid var(--ink);padding-top:.4rem}
+.facts dt{font-size:.85rem;color:var(--mute)}
+.facts dd{margin:0;font-weight:600}
+.route{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0;margin:.5rem 0 1.5rem}
+.route li{flex:1 1 13rem;max-width:none;border-left:4px solid var(--acc);padding:.3rem .8rem;background:var(--tint)}
+section{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:1.5rem 1.75rem;margin:0 0 1.5rem;scroll-margin-top:1rem}
+h2{display:flex;gap:.75rem;align-items:center;font-size:1.45rem;margin:0 0 1rem;padding-bottom:.7rem;border-bottom:1px solid var(--rule)}
+.k{flex:none;width:1.9rem;height:1.9rem;display:inline-grid;place-items:center;border-radius:3px;background:var(--ink);color:var(--panel);font:600 1rem system-ui,sans-serif}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p,li{max-width:46rem}
+.note{color:var(--mute)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:44rem;font-size:.92rem}
+th,td{padding:.6rem .7rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
+th{background:var(--tint);font-weight:600}
+.gap{display:inline-block;padding:0 .55rem;border:1px solid currentColor;border-radius:3px;font-size:.82rem;font-weight:600}
+.g1{color:var(--g1)}.g2{color:var(--g2)}.g3{color:var(--g3)}
+.row{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:.25rem 1rem;padding:.7rem 0;border-top:1px solid var(--rule)}
+.row span{font-weight:600;color:var(--mute)}
+.row p{margin:0}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(16rem,1fr));gap:1rem}
+.slot{margin:0;border:2px dashed var(--rule);border-radius:6px;background:var(--slot);min-height:9rem;display:flex;flex-direction:column;justify-content:center;padding:.75rem;text-align:center;color:var(--mute);font-size:.88rem}
+.slot code{margin-top:.4rem;word-break:break-all}
+.slot.has{border:1px solid var(--rule);padding:0;min-height:0;background:var(--panel);text-align:left;justify-content:flex-start}
+.slot.has code{display:none}
+.slot.has figcaption{padding:.5rem .75rem}
+.slot img{width:100%;height:auto;display:block;border-radius:5px 5px 0 0}
+.write{border:2px dashed var(--rule);border-radius:6px;background:var(--slot);padding:.9rem 1rem;color:var(--mute);margin:.4rem 0 1rem}
+footer{color:var(--mute);font-size:.9rem}
+@media(max-width:60rem){.wrap{display:block;padding:0 1rem}nav{margin:0 -1rem;padding:0;background:var(--bg);border-bottom:1px solid var(--rule);z-index:5}nav ul{display:flex;overflow-x:auto;border:0;padding:.4rem 1rem}nav a{white-space:nowrap;border:0;margin:0;padding:.3rem .6rem}nav b{width:auto;margin-right:.3rem}section{padding:1.1rem}.col{padding-top:1rem}}
+@media(max-width:40rem){.row{grid-template-columns:1fr}}
+@media print{nav{display:none}.wrap{display:block}.slot,tr{break-inside:avoid}}
+
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--acc);z-index:30}
+nav a{transition:color .2s,border-color .2s}
+nav a.on{color:var(--ink);border-left-color:var(--acc);font-weight:600}
+#theme,.chips button{font:inherit;font-size:.88rem;padding:.3rem .8rem;border:1px solid var(--rule);border-radius:999px;background:var(--panel);color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s}
+#theme{margin:.6rem 0 0 .9rem}
+#theme:hover,.chips button:hover{border-color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 .9rem}
+.chips button.on{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+section table tr:hover>td{background:var(--tint)}
+.route li{transition:transform .2s}
+.route li:hover{transform:translateY(-3px)}
+.prog{height:8px;background:var(--tint);border-radius:4px;overflow:hidden}
+.prog div{height:100%;width:0;background:var(--g1);transition:width .4s}
+td label{display:flex;gap:.5rem;align-items:flex-start;cursor:pointer}
+td input{margin-top:.3rem}
+tr.done td{opacity:.55}
+.slot.has img{cursor:zoom-in}
+dialog{border:0;padding:0;background:transparent;max-width:94vw}
+dialog::backdrop{background:rgba(5,10,20,.75)}
+dialog img{display:block;max-width:94vw;max-height:92vh;border-radius:6px}
+.js section{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
+.js section.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js section,.route li,#bar{transition:none}.js section{opacity:1;transform:none}.route li:hover{transform:none}}
+@media print{.js section{opacity:1;transform:none}#bar,#theme{display:none}}
+@media(max-width:60rem){#theme{margin:0 0 0 .4rem}}
+.refs{list-style:none;padding:0;font-size:.92rem}.refs li{padding-left:1.5rem;text-indent:-1.5rem;margin:.45rem 0;overflow-wrap:anywhere}
+body{font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.01em}
+.js section{opacity:1!important;transform:none!important}
+section{border-radius:12px}h2{font-size:1.6rem}.k{border-radius:50%;background:var(--acc);color:var(--panel)}
+header{background:linear-gradient(135deg,#0b1a35,#17408f);color:#fff;border-radius:14px;padding:2rem 2rem 1.6rem;margin:0 0 1.5rem}
+header h1{font-size:2.6rem;font-weight:800;line-height:1.1;margin:0 0 .6rem}
+header .lead{color:#dbe6f8}header .note,header dt{color:#b3c4e0}header dd{color:#fff}header .facts div{border-top-color:rgba(255,255,255,.4)}
+.route{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:1.4rem 0 .4rem}
+.route li{position:relative;flex:none;border:0;background:none;padding:1.2rem .9rem 0 0;cursor:pointer;color:#b3c4e0;font-size:.92rem;transform:none!important}
+.route li strong{display:block;color:#fff;font-size:1rem}.route br{display:none}
+.route li::before{content:"";position:absolute;top:6px;left:0;right:0;height:3px;background:rgba(255,255,255,.25)}
+.route li::after{content:"";position:absolute;top:0;left:0;width:15px;height:15px;box-sizing:border-box;border-radius:50%;background:#0b1a35;border:3px solid #7fb0ff}
+.route li.on::before,.route li.on::after{background:#7fb0ff}.route li:focus-visible{outline-color:#fff}
+.rtxt{margin:.7rem 0 0;padding:.7rem 1rem;border-radius:8px;background:rgba(255,255,255,.12);color:#fff;max-width:none}
+.scroll{border:1px solid var(--rule);border-radius:10px}
+#b tr:first-child th:nth-child(2){background:var(--acc);color:var(--panel)}#b tr:first-child th:nth-child(2)::after{content:" (my choice)";font-weight:400}
+.pnl{border-left:4px solid var(--acc);background:var(--tint);border-radius:0 8px 8px 0;padding:.5rem 1.1rem .8rem;margin:.5rem 0 1rem}
+.pnl::first-letter{text-transform:uppercase}.pnl>h3{margin:.6rem 0 .4rem}.pnl>p{max-width:none}
+.meters{display:grid;grid-template-columns:repeat(auto-fill,minmax(13rem,1fr));gap:.7rem 1.4rem;margin:.5rem 0 1rem}
+.m{font-size:.92rem}.m b{float:right;font-weight:600;color:var(--mute);font-size:.82rem}
+.m i{display:block;height:8px;border-radius:4px;background:var(--tint);margin-top:.3rem;overflow:hidden}.m i::before{content:"";display:block;height:100%;width:var(--v);background:var(--acc)}
+.ready{margin:0 0 .9rem}.ready p{margin:0 0 .4rem;max-width:none}.seg{display:flex;gap:4px}.seg i{flex:1;height:16px;border-radius:4px;background:currentColor;cursor:pointer}
+.gantt{margin:1rem 0;font-size:.82rem;overflow-x:auto}.gantt>div{display:grid;grid-template-columns:11rem repeat(12,minmax(2.2rem,1fr));align-items:center;min-width:42rem;border-top:1px solid var(--rule)}
+.gantt em{font-style:normal;color:var(--mute);text-align:center}.gantt span{padding:.35rem .6rem .35rem 0}
+.gantt b{grid-row:1;height:14px;border-radius:7px;background:var(--acc);cursor:pointer;opacity:.85}.gantt b:hover{opacity:1}.gantt b.done{background:var(--g1)}
+.write b{display:block;color:var(--ink)}.write small{display:block;margin-top:.25rem;font-size:.9rem}
+@media(max-width:40rem){header{padding:1.4rem 1.1rem}header h1{font-size:2rem}.route{grid-template-columns:1fr 1fr;row-gap:.8rem}}
+@media print{.pnl[hidden]{display:block!important}.chips{display:none}header{background:none}header *{color:#14233a!important}}
+.i{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2em;flex:none}
+header{position:relative}.art{position:absolute;right:1.6rem;top:1.2rem;width:8.5rem;height:auto}
+@media(min-width:48rem){header h1{margin-right:9.5rem}}@media(max-width:48rem){.art{display:none}}
+.hi{margin-left:auto;width:1.9rem;height:1.9rem;color:var(--acc);opacity:.8}
+.ri{display:block;width:1.5rem;height:1.5rem;margin-bottom:.35rem;color:#7fb0ff}
+.si{display:block;width:2rem;height:2rem;margin:0 auto .4rem;opacity:.55}.slot.has>.si{display:none}
+.chips button,#theme{display:inline-flex;align-items:center;gap:.4rem}
+th .i,.m .i,.facts dt .i{margin-right:.35rem}.m .i{color:var(--acc)}
+
+:root{--bg:#f3f5fa;--rule:#e1e6ef;--c1:#1d4ed8;--c2:#6d28d9;--c3:#0f766e;--c4:#b45309;--c5:#be185d;--c6:#15803d;--c7:#4338ca;--c8:#0e7490}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--c1:#93c5fd;--c2:#c4b5fd;--c3:#5eead4;--c4:#fcd34d;--c5:#f9a8d4;--c6:#86efac;--c7:#a5b4fc;--c8:#67e8f9}}
+:root[data-theme=dark]{--c1:#93c5fd;--c2:#c4b5fd;--c3:#5eead4;--c4:#fcd34d;--c5:#f9a8d4;--c6:#86efac;--c7:#a5b4fc;--c8:#67e8f9}
+#a,nav a[href="#a"]{--sc:var(--c1)}#b,nav a[href="#b"]{--sc:var(--c2)}#c,nav a[href="#c"]{--sc:var(--c3)}#d,nav a[href="#d"]{--sc:var(--c4)}
+#e,nav a[href="#e"]{--sc:var(--c5)}#f,nav a[href="#f"]{--sc:var(--c6)}#g,nav a[href="#g"]{--sc:var(--c7)}#h,nav a[href="#h"]{--sc:var(--c8)}
+.wrap{max-width:78rem;gap:2.5rem}
+section{border:1px solid var(--rule);border-top:4px solid var(--sc);border-radius:14px;padding:1.75rem 2rem;margin:0 0 1.75rem}
+h2{border:0;padding:0;margin:0 0 1.1rem;font-size:1.55rem;font-weight:650;transition:font-weight .25s}h2:hover{font-weight:800}
+.k{background:var(--sc);color:var(--panel)}.hi{color:var(--sc)}
+h3{color:var(--ink);font-size:1.05rem;margin:1.6rem 0 .5rem}
+h3::before{content:"";display:inline-block;width:.3rem;height:1em;border-radius:2px;background:var(--sc);margin-right:.55rem;vertical-align:-.15em}
+.pnl>h3{margin:.4rem 0}a{color:var(--sc,var(--acc));text-underline-offset:.18em}
+nav ul{border:0}nav a{display:flex;align-items:center;gap:.5rem;border:0;border-radius:8px;margin:0;padding:.4rem .7rem}
+nav a:hover{background:color-mix(in srgb,var(--sc) 12%,transparent);color:var(--ink)}nav a.on{background:color-mix(in srgb,var(--sc) 16%,transparent);color:var(--ink);font-weight:600}
+nav b{display:inline-grid;place-items:center;width:1.5rem;height:1.5rem;margin:0;border-radius:50%;background:var(--sc);color:var(--panel);font-size:.78rem}
+.chips button{border-radius:999px;transition:background .2s,color .2s,border-color .2s,transform .15s}.chips button:hover{border-color:var(--sc);color:var(--sc)}
+.chips button.on{background:var(--sc);border-color:var(--sc);color:var(--panel)}.chips button:active{transform:scale(.96)}
+.pnl{border-left-color:var(--sc);background:var(--tint);background:color-mix(in srgb,var(--sc) 8%,var(--panel))}
+th{background:var(--tint);background:color-mix(in srgb,var(--sc) 10%,var(--panel))}section table tr:hover>td{background:color-mix(in srgb,var(--sc) 6%,transparent)}
+#b tr:first-child th:nth-child(2){background:var(--sc);color:var(--panel)}
+.m i::before,.gantt b{background:var(--sc)}.gantt b.done{background:var(--g1)}.m .i{color:var(--sc)}
+.write,.slot{border:1px dashed color-mix(in srgb,var(--sc) 45%,var(--rule));background:color-mix(in srgb,var(--sc) 5%,var(--panel));border-radius:10px}
+.slot.has{border:1px solid var(--rule);background:var(--panel)}
+header{background:linear-gradient(120deg,#1e1b4b,#3730a3 48%,#0e7490)}
+header h1{font-size:clamp(1.55rem,5vw,2.6rem);font-weight:var(--w,800);font-stretch:var(--wd,100%);line-height:1.12;transition:font-weight .12s,font-stretch .12s}
+@media(min-width:48rem){header h1 span{display:block;white-space:nowrap}}
+.route li:nth-child(1){--rc:#67e8f9}.route li:nth-child(2){--rc:#5eead4}.route li:nth-child(3){--rc:#bef264}.route li:nth-child(4){--rc:#fde047}
+.route li::after{border-color:var(--rc)}.route li.on::before,.route li.on::after{background:var(--rc)}.ri{color:var(--rc)}
+.art g:first-child{stroke:#67e8f9}.art g:last-child{fill:#67e8f9}
+footer{text-align:center;padding:.5rem 0 2rem}
+@media(max-width:60rem){section{padding:1.2rem}}
+@media(prefers-reduced-motion:reduce){h1,h2,.chips button{transition:none}}
+</style>
+</head>
+<body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-u" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></symbol><symbol id="i-cp" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol><symbol id="i-sh" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></symbol><symbol id="i-sc" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol><symbol id="i-tr" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></symbol><symbol id="i-ba" viewBox="0 0 24 24"><path d="M4 20v-9M10 20V4M16 20v-6M2 20h20"/></symbol><symbol id="i-fl" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol><symbol id="i-pn" viewBox="0 0 24 24"><path d="M4 20l1-4L17 4l3 3L8 19zM14 7l3 3"/></symbol><symbol id="i-fo" viewBox="0 0 24 24"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></symbol><symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></symbol><symbol id="i-co" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol><symbol id="i-bu" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></symbol><symbol id="i-ca" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol><symbol id="i-lk" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></symbol><symbol id="i-ky" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3"/></symbol><symbol id="i-sv" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></symbol><symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol><symbol id="i-bg" viewBox="0 0 24 24"><path d="M9 9a3 3 0 016 0v1H9zM8 10h8v5a4 4 0 01-8 0zM3 13h5M16 13h5M5 7l3 2M19 7l-3 2M5 20l3-2M19 20l-3-2"/></symbol><symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol><symbol id="i-id" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.5 16c.6-1.5 1.8-2.2 3.5-2.2s2.9.7 3.5 2.2M15 10h3M15 14h3"/></symbol><symbol id="i-sl" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M4 7h16M4 7l-3 7a3 3 0 006 0zM20 7l-3 7a3 3 0 006 0z"/></symbol><symbol id="i-at" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1.5"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/></symbol><symbol id="i-tm" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></symbol><symbol id="i-gl" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol><symbol id="i-im" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></symbol><symbol id="i-ha" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 000 18z" fill="currentColor"/></symbol><symbol id="i-tg" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></symbol><symbol id="i-ls" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol><symbol id="i-us" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-6 7-6s7 2.5 7 6M16 4.5a3.5 3.5 0 010 7M18 14.5c2.2.6 4 2.4 4 5.5"/></symbol><symbol id="i-aw" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></symbol><symbol id="i-lp" viewBox="0 0 24 24"><path d="M20 12a8 8 0 01-14 5M4 12a8 8 0 0114-5M18 3v4h-4M6 21v-4h4"/></symbol></svg>
+<div class="wrap">
+<nav aria-label="Sections"><ul><li><a href="#a"><b>a</b>About me</a></li><li><a href="#b"><b>b</b>Careers</a></li><li><a href="#c"><b>c</b>Selected career</a></li><li><a href="#d"><b>d</b>Future</a></li><li><a href="#e"><b>e</b>Skills gaps</a></li><li><a href="#f"><b>f</b>Plan</a></li><li><a href="#g"><b>g</b>Reflection</a></li><li><a href="#h"><b>h</b>Evidence</a></li></ul></nav>
+<div class="col">
+<header><svg class="art" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#7fb0ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M100 18l60 22v52c0 40-26 68-60 86-34-18-60-46-60-86V40z" fill="rgba(127,176,255,.14)"/><path d="M80 84l-16 16 16 16M120 84l16 16-16 16M107 78l-14 44"/><path d="M20 52l22 6M16 132l30-14M182 72l-22-8M184 150l-34-20" stroke-opacity=".55" stroke-width="2"/></g><g fill="#7fb0ff"><circle cx="16" cy="50" r="5.5"/><circle cx="12" cy="134" r="5.5"/><circle cx="188" cy="70" r="5.5"/><circle cx="190" cy="152" r="5.5"/></g></svg>
+<h1><span>MUHAMMAD AIMAN AMSYAR</span> <span>BIN AMIRUL AZAM</span></h1>
+<p class="lead">Third-year Computer Science (Software Development) student at UniSZA, aiming to become a Secure Software Developer.</p>
+<dl class="facts"><div><dt>University</dt><dd>Universiti Sultan Zainal Abidin (UniSZA)</dd></div><div><dt>Programme</dt><dd>Bachelor of Computer Science (Software Development) with Honours</dd></div><div><dt>Status</dt><dd>Semester 5</dd></div><div><dt>Graduation</dt><dd>November 2027</dd></div></dl>
+<p class="note">CSA30203 Special Topics in Computer Network Security: Individual E-Portfolio. My route to Secure Software Developer:</p>
+<ol class="route"><li data-d="Web security labs, Cisco Networking Basics, AWS Cloud Practitioner, ISC2 CC and a security-reviewed final-year project (plan in section f)."><strong>Degree</strong><br>Now to Nov 2027</li><li data-d="Apply secure coding in a team: code review, dependency checks and automated security checks in CI. AWS Solutions Architect Associate, and Security+ if my employer supports it."><strong>Junior Software Developer</strong><br>First job, about 2028 to 2031</li><li data-d="Own security-critical features such as authentication and APIs. AWS Security Specialty or Microsoft Cloud and AI Security Engineer Associate, and CSSLP once I meet its experience rule."><strong>Software Developer</strong><br>About 2031 to 2034</li><li data-d="Lead secure design and code review, set secure-coding standards for a team and mentor other developers."><strong>Secure Software Developer</strong><br>Mid-2030s</li></ol>
+</header>
+<main>
+
+<section id="a">
+<h2><span class="k">a</span>My Academic Background, Interests and Career Direction</h2>
+<p>I'm a third-year Bachelor of Computer Science (Software Development) with Honours student at Universiti Sultan Zainal Abidin (UniSZA). I'm in Semester 5 and expect to graduate in November 2027. I enjoy building software and my favourite subject is Object-Oriented Programming. Other relevant courses that I study are Advanced Database, Database, Artificial Intelligence, Web Application Development, Mobile Application Framework and Operating Systems.</p>
+<p><strong>Computing areas that interest me:</strong> software development (especially object-oriented design), web and mobile applications, databases, AI and machine learning in my final-year project, and application security.</p><p><strong>Technical Skills:</strong> Flutter, Python and SQL (Advanced). TypeScript, Java and React (Intermediate). PHP, CSS and HTML (Beginner).</p><p><strong>Personal Skills:</strong> Working Under Pressure, Problem Solving, Critical Thinking, Teamwork and Communication. Outside of programming, I was also the Secretary II of the Persatuan Mahasiswa Fakulti Informatik dan Komputeran (PMFIK) in the 2025/2026 session. My role was to help organise faculty and community programmes for other students throughout the session.</p>
+<h3>Technical skills at a glance</h3><div class="meters"><div class="m" style="--v:90%">Python<b>Advanced</b><i></i></div><div class="m" style="--v:90%">SQL<b>Advanced</b><i></i></div><div class="m" style="--v:60%">Java<b>Intermediate</b><i></i></div><div class="m" style="--v:60%">TypeScript<b>Intermediate</b><i></i></div><div class="m" style="--v:30%">PHP<b>Beginner</b><i></i></div><div class="m" style="--v:30%">CSS<b>Beginner</b><i></i></div></div><h3>Projects</h3>
+<ul>
+<li><strong>Mobile Gym Facility Booking System</strong> (Flutter, TypeScript, SQL). Designed to support 500+ simultaneous users. This is a design target and not yet load-tested. I was the developer and project manager of a four-person team. Grade A in Mobile Application Framework.</li>
+<li><strong>Mobile Classroom Booking System</strong> (Flutter, TypeScript, SQL). Designed to help university students book classrooms. I was the developer. Grade A in Software Development Workshop.</li>
+<li><strong>Final-Year Project (In Progress):</strong> An adaptive web-based tutor for Malaysian Traditional Games Congkak and Dam Haji using Bayesian Knowledge Tracing with game-informed guess parameters. Integrating Malaysian Traditional Games with modern machine learning and artificial intelligence algorithms. (TypeScript, React, Python, SQL).</li>
+</ul>
+<p><strong>Work I enjoy:</strong> Building Things. Solving Complex Problems. Working in teams.</p> <p><strong>Initial Aspiration:</strong> Secure Software Developer. I have always been interested in helping protect systems from attackers.</p>
+<h3>Evidence</h3><div class="slots" data-slots="a-gym-app:Gym Booking System screenshot|a-classroom-app:Classroom Booking System screenshot|a-fyp:Final-year project screenshot|a-pmfik:PMFIK role evidence"></div></section>
+
+<section id="b">
+<h2><span class="k">b</span>Career Exploration</h2>
+<div class="scroll"><table>
+<tr><th></th><th>Secure Software Developer</th><th>Application Security Engineer</th><th>DevSecOps Engineer</th></tr>
+<tr><th>Job titles</th><td>Secure Software Developer. Software Security Developer. Secure Coding Engineer.</td><td>Application Security Engineer. Application Security Analyst. Application Security Specialist.</td><td>DevSecOps Engineer. Security DevOps Engineer. DevOps Security Engineer.</td></tr>
+<tr><th>Main responsibilities</th><td>Writing secure and reliable source code.</td><td>Conducting application security assessments.</td><td>Integrating security tools into Continuous Integration and Continuous Deployment (CI/CD) pipelines.</td></tr>
+<tr><th>Technical skills</th><td>Programming. Web Development. Backend Development.</td><td>Programming. Web Application Security. Vulnerability Assessment.</td><td>Programming. CI/CD. Cloud Computing.</td></tr>
+<tr><th>Personal skills</th><td>Analytical thinking. Problem-solving. Attention to detail.</td><td>Critical thinking. Analytical and investigative skills. Attention to detail.</td><td>Problem-solving. Critical thinking. Analytical thinking.</td></tr>
+<tr><th>Qualifications and certifications</th><td>Bachelor's Degree in Computer Science. Certified Secure Software Lifecycle Professional (CSSLP)</td><td>Bachelor's Degree in Computer Science. Certified Application Security Engineer (CASE).</td><td>Bachelor's Degree in Computer Science. Certified DevSecOps Professional (CDP).</td></tr>
+<tr><th>Industries</th><td>Banking and financial services. Software development companies. Telecommunications.</td><td>Banking and financial services. Digital banking and fintech. E-commerce.</td><td>Cloud computing. Banking and financial technology. Telecommunications.</td></tr>
+<tr><th>Career progression</th><td>Junior Software Developer → Software Developer → Secure Software Developer</td><td>Junior Security Analyst → Application Security Analyst → Application Security Engineer</td><td>Junior DevOps Engineer → DevOps Engineer → DevSecOps Engineer</td></tr>
+</table></div>
+<h3>Evidence</h3><div class="slots" data-slots="b-ssd-1:Job ad, Secure Software Developer|b-ssd-2:Job ad, Secure Software Developer|b-ase-1:Job ad, Application Security Engineer|b-ase-2:Job ad, Application Security Engineer|b-dso-1:Job ad, DevSecOps Engineer|b-dso-2:Job ad, DevSecOps Engineer"></div></section>
+
+<section id="c">
+<h2><span class="k">c</span> My Selected Career and Its Relevance to Network Security</h2>
+<p><strong>Selected Career:</strong> Secure Software Developer.</p>
+<h3>Why I Chose It?</h3>
+<p>My selected career pathway is Secure Software Developer. I chose this career because I enjoy building software, developing applications, and solving problems through programming. I am particularly interested in creating software that is not only functional and user-friendly but also secure and reliable. As technology continues to advance, I believe secure software development is an important career because applications must be protected against cyber threats and unauthorised access.</p>
+<h3>Fit With My Interests and Degree</h3>
+<p>This career relates closely to my personal interests because I enjoy developing software and exploring how different technologies work together. Object-Oriented Programming is my favourite subject because I enjoy designing classes, implementing program logic, and building software applications. My experience in developing mobile and web-based applications has also increased my interest in software development and motivated me to pursue this career.
+Furthermore, I have gained practical experience through several software development projects. For example, I developed a Mobile Gym Facility Booking System using Flutter, TypeScript and SQL as part of a four-person team, where I also took responsibility as the project manager. I also developed a Mobile Classroom Booking System using Flutter, TypeScript and SQL. Currently, I am working on my Final-Year Project, which involves developing an adaptive web-based tutor for Malaysia Traditional Games using Bayesian Knowledge Tracing. These projects have helped me improve my programming, database management, teamwork, and problem-solving skills.</p>
+<h3>Where Network Security Appears in the Role</h3>
+<ul>
+<li><strong>How Clients Talk to Services?:</strong> Encrypted Channels (TLS/HTTPS), API Rate Limiting, Input Validation.</li>
+<li><strong>Who Can Reach What?:</strong> Authentication, Authorisation, IAM, Least Privilege, Zero Trust.</li>
+<li><strong>Where Systems Sit?:</strong> Network Zones, Keeping Databases Off the Public Internet, Firewalls and WAF, DDoS Protection.</li>
+<li><strong>Protecting Data:</strong> Encryption in Transit and at rest, PDPA and ISO 27001 Alignment.</li>
+<li><strong>Protecting the Application:</strong> OWASP Top 10, Secure SDLC, Security Testing in CI/CD.</li>
+</ul>
+<h3>Security Responsibilities I Would Carry</h3>
+<p>Writing code that validates input, passwords and secrets safely. Building authentication, authorisation and API protection. Threat modelling with my team before building a feature. Fixing vulnerabilities found by code review, code scans and dependency checks. Keeping TLS and database access configured correctly. Aligning my code with regulation such as the PDPA.</p>
+<h3>Why a Staged Route?</h3>
+<p>Secure Software Developer is a specialisation built on strong general development skills. So the route at the top of this page starts with a Junior Software Developer role, where I can practise secure coding in a team, before I specialise.</p>
+<h3>Evidence</h3><div class="slots" data-slots="c-ad-network:Job ad showing network security duties|c-ad-secure:Job ad showing secure coding responsibilities"></div></section>
+
+<section id="d">
+<h2><span class="k">d</span>Future Prospects and Emerging Developments</h2>
+<h3>1. Artificial Intelligence</h3>
+<div class="row"><span>What is Happening?</span><p>OWASP's latest LLM Top 10 keeps prompt injection first and moves excessive agency up to third as AI agents start calling APIs and running code. Security job ads already ask for AI security: The Access Group (29 Oct 2026), Appspace (27 Aug 2026) and Avanade (27 Nov 2026).</p></div>
+<div class="row"><span>How it May Change My Career?</span><p>I will build features that call AI models and agents, so I must decide what data a model can reach and which APIs an agent may call, with whose permissions. OWASP advises enforcing authorisation outside the model, so that check belongs in my code. AI-written code also needs the same review as any other code.</p></div>
+<div class="row"><span>Skills I Will Need</span><p>Threat modelling for LLM and agent systems, least-privilege API access, network and data-flow boundaries for AI services, AI governance basics.</p></div>
+<h3>2. Zero Trust and Identity-Centric Security</h3>
+<div class="row"><span>What is Happening?</span><p>PwC Malaysia reports that attackers increasingly sign in with trusted identities instead of breaking in, and recommends continuous verification, least privilege, segmentation and MFA. NACSA's chief executive describes digital identity as central to national cyber defence.</p></div>
+<div class="row"><span>How it May Change My Career?</span><p>The network edge matters less than who or what is calling a service. I expect to build identity into the application first (OpenID Connect login, short-lived tokens, service-to-service authentication), then work with network zones so a stolen identity cannot move freely.</p></div>
+<div class="row"><span>Skills I Will Need</span><p>IAM and single sign-on (OAuth 2.0, OpenID Connect), MFA, role-based access, micro-segmentation, service-to-service authentication, NIST SP 800-207.</p></div>
+<h3>3. Privacy and Cyber-Security Regulation in Malaysia</h3>
+<div class="row"><span>What is Happening?</span><p>The PDPA amendments gave data processors direct security duties and raised penalties from 1 April 2025, then added mandatory breach notification, DPO appointment and data portability from 1 June 2025. The Cyber Security Act 2024 has been in force since 26 August 2024: critical-infrastructure entities must run yearly risk assessments, be audited at least every two years and report incidents, and cyber security service providers need a licence. NACSA also asks critical entities to prepare software and cryptographic bills of materials.</p></div>
+<div class="row"><span>How it May Change My Career?</span><p>Compliance becomes a design input: logging and detection that supports breach notification, minimised and encrypted personal data, and documented dependencies.</p></div>
+<div class="row"><span>Skills I Will Need</span><p>PDPA principles and privacy by design, incident-response and logging design, ISO 27001 basics, SBOM tooling, reading regulator codes of practice.</p></div>
+<h3>4. Post-Quantum Cryptography</h3>
+<div class="row"><span>What is Happening?</span><p>NACSA published the MyKriptografi Action Plan 2026 to 2030, a National PQC Migration Plan and testing sandbox launched on 9 July 2026, and Malaysia ranked Tier 1 for PQC readiness in ASEAN. Critical entities must inventory cryptographic assets and plan migration, with 2030 as the national target.</p></div>
+<div class="row"><span>How it May Change My Career?</span><p>Developers choose TLS libraries, key-management and signature approaches, so I need crypto-agility: knowing where public-key cryptography is used and being able to swap algorithms without redesigning the system.</p></div>
+<div class="row"><span>Skills I Will Need</span><p>TLS and PKI fundamentals, key management, cryptographic inventory, NIST's post-quantum standards.</p></div>
+<h3>Evidence</h3><div class="slots" data-slots="d-ai:Job ad or source on AI security|d-regulation:Source on PDPA or Cyber Security Act|d-pqc:Source on post-quantum cryptography"></div></section>
+
+<section id="e">
+<h2><span class="k">e</span>My Transferable Skills and Competency Gaps</h2>
+<div class="scroll"><table>
+<tr><th>Career Requirement</th><th>My Current Capability</th><th>Evidence</th><th>Gap</th><th>Improvement Needed</th></tr>
+<tr><td>Programming</td><td>Advanced</td><td>	Experience developing mobile and web applications using Flutter, Python, TypeScript and SQL through academic and team projects.</td><td><span class="gap g1">Minor</span></td><td>Practise secure coding in my own stack: input validation, safe error handling, password hashing and session handling (applied in my final-year project, section f).</td></tr>
+<tr><td>Database Knowledge</td><td>Advanced</td><td>Applied SQL and database management in the Gym Facility Booking System, Classroom Booking System and final-year project.</td><td><span class="gap g1">Minor</span></td><td>Improve database security by implementing parameterised queries, least-privilege access control and secure data handling.</td></tr>
+<tr><td>Software Development</td><td>Intermediate</td><td>Developed two mobile application projects and currently developing an adaptive web-based tutor for the final-year project.</td><td><span class="gap g2">Moderate</span></td><td>Gain experience with secure software development practices, software architecture (including cloud basics) and secure coding standards.</td></tr>
+<tr><td>Data Analytics</td><td>Beginner</td><td>Currently working on a final-year project involving Bayesian Knowledge Tracing and student knowledge estimation.</td><td><span class="gap g3">Major</span></td><td>Strengthen knowledge of data analysis, data preprocessing and model evaluation, starting with evaluating the tutor model in my final-year project (section f).</td></tr>
+<tr><td>Problem Solving</td><td>Intermediate</td><td>	Applied problem-solving skills in developing the Gym Facility Booking System, Classroom Booking System and adaptive learning system.</td><td><span class="gap g2">Moderate</span></td><td>Practise solving cybersecurity-related problems through hands-on security challenges, vulnerability assessments and Web Security Academy labs.</td></tr>
+<tr><td>Teamwork</td><td>Advanced</td><td>Worked as the developer and project manager of a four-person team for the Gym Facility Booking System.</td><td><span class="gap g1">Minor</span></td><td>Improve collaborative software development using Git and GitHub.</td></tr>
+<tr><td>Communication</td><td>Advanced</td><td>Served as Secretary II of PMFIK, helping organise faculty and community programmes.</td><td><span class="gap g1">Minor</span></td><td>Improve technical documentation and practise explaining software security concepts to technical and non-technical audiences.</td></tr>
+<tr><td>Project Management</td><td>Beginner</td><td>Served as project manager for a four-person team developing the Gym Facility Booking System.</td><td><span class="gap g3">Major</span></td><td>	Improve project planning, task delegation, risk management and progress monitoring, using a task board and weekly progress log (section f).</td></tr>
+<tr><td>Basic Networking</td><td>Beginner</td><td>Studied Operating Systems and developed web-based and mobile applications that involve client-server and database interactions.</td><td><span class="gap g3">Major</span></td><td>Strengthen networking fundamentals, including TCP/IP, DNS, HTTP/HTTPS, firewalls and network security, also in the cloud (security groups, private subnets) and through ISC2 CC.</td></tr>
+<tr><td>Critical Thinking</td><td>Intermediate</td><td>Applied analytical thinking when designing software solutions, developing application features and working on the Bayesian Knowledge Tracing component of the final-year project.</td><td><span class="gap g2">Moderate</span></td><td>Practise threat modelling, security risk assessment and identifying potential vulnerabilities during the software development lifecycle.</td></tr>
+</table></div>
+<h3>Evidence</h3><div class="slots" data-slots="e-github:GitHub repositories of my projects|e-results:Course results or transcript"></div></section>
+
+<section id="f">
+<h2><span class="k">f</span>My Personal Career Development Plan</h2>
+<div class="scroll"><table>
+<tr><th>Goal</th><th>Action</th><th>Expected evidence</th><th>Timeline</th><th>Gap it closes (section e)</th></tr>
+<tr><td>Publish Proof of My Work</td><td>Publish E-Portfolio. Upload the three projects with READMEs after removing passwords and keys</td><td>Live site, three repos</td><td>Dec 2026</td><td>Communication. Teamwork</td></tr>
+<tr><td>Close the Networking Gap</td><td>Finish Cisco's free Networking Basics. Write up four Packet Tracer or Wireshark labs</td><td>Cisco badge, four lab write-ups</td><td>Jan to Feb 2027</td><td>Basic Networking</td></tr>
+<tr><td>Find and fix Web Flaws</td><td>PortSwigger Web Security Academy: SQL injection, XSS, authentication, access control. About 30 labs, lab environments only</td><td>Progress screenshots, short write-ups</td><td>Feb to Apr 2027</td><td>Programming. Problem Solving</td></tr>
+<tr><td>Make My Final-Year Project the Proof</td><td>OWASP Top 10 review: fix SQL injection, XSS, session handling and password hashing. Test on a deployment with HTTPS. Write a threat model. Evaluate the Bayesian model on held-out data</td><td>Before / after findings table, threat model, model evaluation results, commit history</td><td>Mar to May 2027</td><td>Programming. Database Knowledge. Critical Thinking. Data Analytics</td></tr>
+<tr><td>Cloud Literacy</td><td>Free AWS Skill Builder prep, then sit Cloud Practitioner</td><td>Certificate</td><td>By Jun 2027</td><td>Software Development</td></tr>
+<tr><td>Practical Experience</td><td>Apply for industrial training in a software, cloud or security team. Log security tasks. Keep a task board and weekly progress log. Ask my supervisor for a reference</td><td>Placement letter, logbook, reference</td><td>Apply now. Placement per UniSZA schedule</td><td>Software Development. Project Management. Teamwork</td></tr>
+<tr><td>Cloud Network Security in Practice</td><td>Build and document a small three-tier AWS app: public web tier, private database, security groups, least-privilege IAM, budget alarm. Tear it down afterwards</td><td>Diagram, README, configuration screenshots</td><td>Jun to Aug 2027</td><td>Basic Networking. Software Development</td></tr>
+<tr><td>Security Credential</td><td>Study and sit ISC2 CC. Security+ after graduation or with employer support</td><td>CC certificate</td><td>By Aug 2027</td><td>Basic Networking. Critical Thinking.</td></tr>
+<tr><td>Automate Security Checks</td><td>Add GitHub Actions to my repositories: dependency scan, code scan and secret scan. Write a one-page secure-coding checklist for my team projects</td><td>Workflow files, passing scan results, checklist</td><td>Jun to Sep 2027</td><td>Software Development. Teamwork</td></tr>
+<tr><td>Professional Activity</td><td>Enter one student CTF</td><td>Participation certificate, short write-up</td><td>Sep to Nov 2027</td><td>Problem Solving. Communication</td></tr>
+<tr><td>Job-ready at Graduation</td><td>Update portfolio and CV. Apply for graduate roles at security-focused software firms</td><td>CV, applications</td><td>Sep to Nov 2027</td><td>Communication. Overall readiness</td></tr>
+</table></div>
+<h3>Beyond graduation</h3>
+<ul><li><strong>About 2028 to 2031, Junior Software Developer:</strong> build a secure-coding track record in a team (code review, dependency checks, CI security checks), sit AWS Solutions Architect Associate to understand cloud design, and take Security+ if an employer supports it.</li>
+<li><strong>About 2031 to 2034, Software Developer:</strong> own security-critical features such as authentication and APIs; AWS Security Specialty or Microsoft Cloud and AI Security Engineer Associate, and CSSLP once I meet its experience rule.</li>
+<li><strong>Mid-2030s, Secure Software Developer:</strong> lead secure design and code review, set secure-coding standards for a team and mentor developers. I may later move into security architecture if it still interests me.</li></ul>
+<h3>Evidence</h3><div class="slots" data-slots="f-networking:Networking Basics badge, when done|f-lab:Lab write-up or Web Security Academy progress|f-cert:Certificate, when earned"></div></section>
+
+<section id="g"><h2><span class="k">g</span>Personal Reflection</h2><p class="note"></p><h3>What did I learn about a Secure Software Developer career?</h3><div class="write"><b>I learned that being a Secure Software Developer involves more than just writing code and developing applications. It also requires understanding security threats, identifying vulnerabilities, protecting user data and ensuring that software is reliable and secure. From exploring other careers, I discovered that Application Security Engineers focus more on security assessments, while DevSecOps Engineers integrate security tools into the development process. This made me realise that a Secure Software Developer needs both strong programming skills and knowledge of cybersecurity.</b></div><h3>How has my understanding of network security changed?</h3><div class="write"><b>Before taking CSA30203, I mainly thought that network security was about protecting networks from hackers and preventing unauthorised access. However, I now understand that network security is also closely connected to the applications that developers build. Concepts such as TLS/HTTPS, authentication, authorisation, firewalls and network segmentation play important roles in protecting applications and user information. This subject has helped me realise that security should be considered throughout the software development process rather than added only after an application is completed.</b></div><h3>Which of my existing skills could help me enter this career?</h3><div class="write"><b>I believe my programming skills in Python, SQL, Flutter and TypeScript will help me pursue a career as a Secure Software Developer. My experience developing the Mobile Gym Facility Booking System, Mobile Classroom Booking System and my Final-Year Project has strengthened my software development, database management and problem-solving abilities. I also gained teamwork and leadership experience when I managed a four-person project team and served as Secretary II of PMFIK. These experiences have given me a strong foundation to continue improving my technical and professional skills in cybersecurity.</b></div><h3>What is my most important competency gap?</h3><div class="write"><b>My most important competency gap is basic networking because I currently have limited knowledge and practical experience in networking concepts. I understand that a Secure Software Developer needs to know how applications communicate through networks and how to protect these communications from security threats. Without strong networking knowledge, it may be difficult for me to understand and implement security measures such as TLS, firewalls and network access control effectively. Therefore, I need to improve my networking fundamentals through Cisco Networking Basics and practical Packet Tracer or Wireshark exercises.</b></div><h3>What is the first action I am personally committed to taking?</h3><div class="write"><b>The first action I am committed to taking is publishing my career e-portfolio and uploading my software development projects to GitHub with proper documentation. I will include project descriptions, architecture diagrams, setup instructions and security notes while ensuring that sensitive information such as passwords and API keys is removed. After that, I plan to complete Cisco Networking Basics to strengthen my understanding of networking fundamentals. I believe these steps will help me build a stronger foundation and prepare myself for my future career as a Secure Software Developer.</b></div>
+</section>
+
+<section id="h">
+<h2><span class="k">h</span>Supporting Evidence and References</h2>
+<h3>How to add evidence</h3><p>Save each screenshot in a folder called <code>evidence</code> next to <code>index.html</code>, using the file name shown in its grey box (png, jpg or webp). It appears here automatically. Show the URL and date in job-ad screenshots, and hide personal details such as IC number, phone and address.</p><p class="note">Job ads accessed December 2026. Job advertisements are referenced by company, role, location and link, with the posting date where the ad shows one. Other sources follow in APA 7th edition style.</p>
+<h3>Secure Software Developer</h3>
+<ul>
+<li><a href="https://apply.workable.com/insidersecurity/jobs/view/92A106F64F.md">InsiderSecurity, Software Engineer</a> (Kuala Lumpur, 22 May 2025)</li>
+<li><a href="https://www.3ds.com/careers/jobs/software-engineer-platform-dev-548607">Dassault Systèmes, Software Engineer (Platform Development)</a> (Petaling Jaya, about Jun 2026)</li>
+</ul>
+<h3>Application Security Engineer</h3>
+<ul>
+<li><a href="https://jobs.dragonfly.xyz/companies/bybit/jobs/89052103">Bybit, Senior Application Security Engineer</a> (Kuala Lumpur, 7 Aug 2026)</li>
+<li><a href="https://my.hiredly.com/jobs/jobs-malaysia-avenga-malaysia-sdn-bhd-job-application-security-engineer">Avenga, Application Security Engineer</a> (Kuala Lumpur)</li>
+</ul>
+<h3>DevSecOps Engineer</h3>
+<ul>
+<li><a href="https://jobs.dragonfly.xyz/companies/bybit/jobs/100747363-security-software-engineer-devsecops">Bybit, Security Software Engineer (DevSecOps)</a> (Kuala Lumpur, 25 Nov 2026)</li>
+<li><a href="https://www.accenture.com/my-en/careers/jobdetails?id=14879424_en">Accenture, DevSecOps Engineer</a> (Kuala Lumpur)</li>
+</ul>
+<h3>Related role (supports the cloud actions in section f): Cloud Security Engineer</h3>
+<ul>
+<li><a href="https://jobs.morganphilips.com/en-my/cloud-security-engineer-kuala-lumpur-149073">Morgan Philips, Cloud Security Engineer</a> (Kuala Lumpur)</li>
+<li><a href="https://careers-page.com/weshine-2/job/5W9X4645">Weshine, Cloud Security Engineer II</a> (Kuala Lumpur)</li>
+</ul>
+<h3>Long-term option: Security Architect</h3>
+<ul>
+<li><a href="https://careerseng-teleperformance.icims.com/jobs/89437/solution-architect---eng---kl/job">Teleperformance, Solution Architect (Eng)</a> (Kuala Lumpur, 30 Sep 2026)</li>
+<li><a href="https://apply.workable.com/teleport-careers/jobs/view/7F5F714877.md">Teleport, Security Architect</a> (Kuala Lumpur, 22 Jul 2026)</li>
+<li><a href="https://www.robertwalters.com.my/techtransformation/jobs/cybersecurityinformationsecurity/1896189-cybersecurity-solution-architect.html">Robert Walters, Cybersecurity Solution Architect</a> (Kuala Lumpur)</li>
+<li><a href="https://amazon.jobs/jobs/2811454">AWS, Senior Security Solutions Architect (ASEAN)</a> (Malaysia)</li>
+</ul>
+<h3>Future prospects</h3>
+<ul>
+<li><a href="https://careers.ta.com/companies/the-access-group/jobs/98378454-product-security-architect">The Access Group, Product Security Architect</a> (29 Oct 2026)</li>
+<li><a href="https://portfoliojobs.llrpartners.com/companies/appspace-2/jobs/91350873-security-architect">Appspace, Security Architect</a> (27 Aug 2026)</li>
+<li><a href="https://www.shecodes.io/jobs/trust-architect-avanade-e4a6a4">Avanade, Trust Architect</a> (27 Nov 2026)</li>
+<li><a href="https://www.pwc.com/my/en/perspective/digital/260515-new-shape-of-cyber-threat-risk-malaysia-ai-quantum-trust.html">PwC Malaysia, AI, quantum and trust: a new shape of cyber risk in Malaysia</a> (15 May 2026)</li>
+</ul>
+<h3>References</h3><ol class="refs"><li>Amazon Web Services. (n.d.). <em>AWS Certified Cloud Practitioner</em>. <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/">https://aws.amazon.com/certification/certified-cloud-practitioner/</a></li><li>Amazon Web Services. (n.d.). <em>AWS Certified Security - Specialty</em>. <a href="https://aws.amazon.com/certification/certified-security-specialty/">https://aws.amazon.com/certification/certified-security-specialty/</a></li><li>Amazon Web Services. (n.d.). <em>AWS Certified Solutions Architect - Associate</em>. <a href="https://aws.amazon.com/certification/certified-solutions-architect-associate/">https://aws.amazon.com/certification/certified-solutions-architect-associate/</a></li><li>Baker McKenzie. (2024, December 27). <em>Malaysia: Personal Data Protection (Amendment) Act 2024 to come into force</em>. <a href="https://insightplus.bakermckenzie.com/bm/data-technology/malaysia-personal-data-protection-amendment-act-2024-to-come-into-force">https://insightplus.bakermckenzie.com/bm/data-technology/malaysia-personal-data-protection-amendment-act-2024-to-come-into-force</a></li><li>Baker McKenzie. (2024). <em>Malaysia: Cyber Security Act 2024 and subsidiary regulations in force on 26 August 2024</em>. <a href="https://insightplus.bakermckenzie.com/bm/data-technology/asia-pacific-malaysia-cyber-security-act-2024-and-subsidiary-regulations-in-force-on-26-august-2024">https://insightplus.bakermckenzie.com/bm/data-technology/asia-pacific-malaysia-cyber-security-act-2024-and-subsidiary-regulations-in-force-on-26-august-2024</a></li><li>Bernama. (2026, September 15). <em>Malaysia only ASEAN nation rated Tier 1 for PQC readiness</em>. <a href="https://bernama.com/en/general/news.php?id=2607391">https://bernama.com/en/general/news.php?id=2607391</a></li><li>Bernama. (2026, October 31). <em>Strengthening digital identity key to national cyber defence - NACSA</em>. <a href="https://bernama.com/en/general/news.php?id=2628349">https://bernama.com/en/general/news.php?id=2628349</a></li><li>Cisco. (n.d.). <em>Networking Basics</em> [Digital badge]. Credly. <a href="https://www.credly.com/org/cisco/badge/networking-basics">https://www.credly.com/org/cisco/badge/networking-basics</a></li><li>Cisco Networking Academy. (n.d.). <em>Cisco Networking Academy courses (Networking Basics)</em>. <a href="https://www.cisco.com/c/m/en_sg/partners/cisco-networking-academy/emear-courses.html">https://www.cisco.com/c/m/en_sg/partners/cisco-networking-academy/emear-courses.html</a></li><li>Cloud Security Alliance. (2026, October 21). <em>The OWASP Top 10 for LLM Applications (2026): What changed and why it matters</em>. <a href="https://cloudsecurityalliance.org/articles/the-owasp-top-10-for-llm-applications-2026-what-changed-and-why-it-matters">https://cloudsecurityalliance.org/articles/the-owasp-top-10-for-llm-applications-2026-what-changed-and-why-it-matters</a></li><li>CMS. (2024). <em>Malaysia's new Cyber Security law takes effect</em>. <a href="https://cms.law/en/int/legal-updates/malaysia-s-new-cyber-security-law-takes-effect">https://cms.law/en/int/legal-updates/malaysia-s-new-cyber-security-law-takes-effect</a></li><li>CompTIA. (n.d.). <em>How much does the CompTIA Security+ certification cost?</em>. <a href="https://www.comptia.org/faq/security/how-much-does-the-comptia-security-certification-cost">https://www.comptia.org/faq/security/how-much-does-the-comptia-security-certification-cost</a></li><li>CSO Online. (2026, September 10). <em>10 most critical LLM vulnerabilities</em>. <a href="https://www.csoonline.com/article/575497/owasp-lists-10-most-critical-large-language-model-vulnerabilities.html">https://www.csoonline.com/article/575497/owasp-lists-10-most-critical-large-language-model-vulnerabilities.html</a></li><li>EC-Council. (n.d.). <em>Certified Application Security Engineer (CASE)</em>. <a href="https://cert.eccouncil.org/ec-certified-application-security-engineer.html">https://cert.eccouncil.org/ec-certified-application-security-engineer.html</a></li><li>ISC2. (n.d.). <em>CSSLP experience requirements</em>. <a href="https://www.isc2.org/certifications/csslp/experience-requirements">https://www.isc2.org/certifications/csslp/experience-requirements</a></li><li>ISC2. (n.d.). <em>Certified in Cybersecurity (CC)</em>. <a href="https://www.isc2.org/certifications/cc">https://www.isc2.org/certifications/cc</a></li><li>Malay Mail. (2026, July 9). <em>Going beyond encryption, Malaysia rolls out quantum cryptography sandbox to safeguard digital borders</em>. <a href="https://www.malaymail.com/amp/news/malaysia/2026/07/09/going-beyond-encryption-malaysia-rolls-out-quantum-cryptography-sandbox-to-safeguard-digital-borders/226998">https://www.malaymail.com/amp/news/malaysia/2026/07/09/going-beyond-encryption-malaysia-rolls-out-quantum-cryptography-sandbox-to-safeguard-digital-borders/226998</a></li><li>Microsoft. (n.d.). <em>Microsoft Certified: Cloud and AI Security Engineer Associate</em>. Microsoft Learn. <a href="https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/">https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/</a></li><li>National Cyber Security Agency. (2026). <em>Pelan Tindakan MyKriptografi 2026-2030 (MyKriptografi Action Plan 2026-2030)</em>. <a href="https://www.nacsa.gov.my/pelan-tindakan-mykriptografi.php">https://www.nacsa.gov.my/pelan-tindakan-mykriptografi.php</a></li><li>PortSwigger. (n.d.). <em>Web Security Academy</em>. <a href="https://portswigger.net/web-security">https://portswigger.net/web-security</a></li><li>Practical DevSecOps. (n.d.). <em>Certified DevSecOps Professional (CDP)</em>. <a href="https://www.practical-devsecops.com/certified-devsecops-professional/">https://www.practical-devsecops.com/certified-devsecops-professional/</a></li><li>PwC Malaysia. (2026, May 15). <em>AI, quantum and trust: A new shape of cyber risk in Malaysia</em>. <a href="https://www.pwc.com/my/en/perspective/digital/260515-new-shape-of-cyber-threat-risk-malaysia-ai-quantum-trust.html">https://www.pwc.com/my/en/perspective/digital/260515-new-shape-of-cyber-threat-risk-malaysia-ai-quantum-trust.html</a></li><li>Sunway University. (2026). <em>SunCTF 2026</em>. <a href="https://sunwayuniversity.edu.my/news/2026/sunctf-2026">https://sunwayuniversity.edu.my/news/2026/sunctf-2026</a></li><li>TAR UMT FOCS. (2026). <em>TAR UMT FOCS participation in International Battle of Hackers (IBOH) 2026</em>. <a href="https://focs.tarc.edu.my/highlights/tar-umt-focs-participation-in-international-battle-of-hackers-iboh-2026">https://focs.tarc.edu.my/highlights/tar-umt-focs-participation-in-international-battle-of-hackers-iboh-2026</a></li></ol><h3>Profile and certificates</h3><div class="slots" data-slots="h-cv:CV|h-linkedin:LinkedIn profile|h-certs:Certificates"></div></section>
+
+</main>
+<footer>Drafted with AI assistance (Claude, by Anthropic) from facts I supplied. I reviewed and edited the content. Last updated December 2026.</footer>
+</div>
+</div>
+<script>
+document.querySelectorAll('.slots').forEach(g=>{g.dataset.slots.split('|').forEach(p=>{const j=p.indexOf(':'),k=p.slice(0,j),c=p.slice(j+1),f=document.createElement('figure'),x=['png','jpg','jpeg','webp'];f.className='slot';f.innerHTML='<figcaption></figcaption><code></code>';f.firstChild.textContent=c;f.lastChild.textContent='evidence/'+k+'.png';g.append(f);let n=0;const i=new Image();i.alt=c;i.onload=()=>{f.classList.add('has');f.prepend(i)};i.onerror=()=>{if(++n<x.length)i.src='evidence/'+k+'.'+x[n]};i.src='evidence/'+k+'.'+x[0]})});
+</script>
+<script>
+(()=>{
+const D=document,R=D.documentElement,$=(q,r=D)=>[...r.querySelectorAll(q)];
+try{const t=localStorage.getItem('theme');if(t)R.dataset.theme=t}catch(e){}
+const bar=D.createElement('div');bar.id='bar';D.body.prepend(bar);
+const upd=()=>{bar.style.width=(scrollY/Math.max(1,D.body.scrollHeight-innerHeight)*100)+'%'};
+addEventListener('scroll',upd,{passive:true});upd();
+const li=D.createElement('li'),tb=D.createElement('button');tb.id='theme';tb.type='button';tb.textContent='Switch theme';
+tb.onclick=()=>{const d=(R.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'))==='dark';R.dataset.theme=d?'light':'dark';try{localStorage.setItem('theme',R.dataset.theme)}catch(e){}};
+li.append(tb);D.querySelector('nav ul').append(li);
+const links=$('nav a[href^="#"]');
+if('IntersectionObserver' in window){
+R.classList.add('js');
+const rv=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.05});
+const sp=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-25% 0px -65% 0px'});
+$('section').forEach(x=>{rv.observe(x);sp.observe(x)});
+}
+const chips=(sec,items,fn)=>{const w=D.createElement('div');w.className='chips';items.forEach(([l,v],n)=>{const b=D.createElement('button');b.type='button';b.textContent=l;if(!n)b.className='on';b.onclick=()=>{$('button',w).forEach(x=>x.classList.toggle('on',x===b));fn(v)};w.append(b)});D.querySelector('#'+sec+' .scroll').before(w)};
+const tB=D.querySelector('#b table');
+chips('b',[['All three','0'],['Secure Software Developer','1'],['Application Security Engineer','2'],['DevSecOps Engineer','3']],v=>{[...tB.rows].forEach(r=>[...r.cells].forEach((c,i)=>c.hidden=!(v==='0'||i==0||i==+v)));tB.style.minWidth=v==='0'?'':'0'});
+const tE=D.querySelector('#e table');
+chips('e',[['All gaps',''],['Minor','Minor'],['Moderate','Moderate'],['Major','Major']],v=>[...tE.rows].slice(1).forEach(r=>r.hidden=!(v===''||r.querySelector('.gap').textContent===v)));
+const tF=D.querySelector('#f table'),rows=[...tF.rows].slice(1);let st=[];
+try{st=JSON.parse(localStorage.getItem('plan'))||[]}catch(e){}
+const pg=D.createElement('div');pg.innerHTML='<div class="prog"><div></div></div><p class="note"></p>';D.querySelector('#f .scroll').before(pg);
+const sh=()=>{const n=rows.filter((r,i)=>st[i]).length;pg.querySelector('.prog div').style.width=n/rows.length*100+'%';pg.querySelector('p').textContent=n+' of '+rows.length+' actions complete (tick a box to track progress)'};
+rows.forEach((r,i)=>{const c=r.cells[0],l=D.createElement('label'),k=D.createElement('input');k.type='checkbox';k.checked=!!st[i];r.classList.toggle('done',k.checked);l.append(k,c.textContent);c.textContent='';c.append(l);k.onchange=()=>{st[i]=k.checked;r.classList.toggle('done',k.checked);try{localStorage.setItem('plan',JSON.stringify(st))}catch(e){}sh()}});
+sh();
+const L=D.createElement('dialog');L.innerHTML='<img alt="">';D.body.append(L);L.onclick=()=>L.close();
+D.addEventListener('click',e=>{const i=e.target.closest('.slot.has img');if(i){L.firstChild.src=i.src;L.firstChild.alt=i.alt;L.showModal()}});
+})();
+</script>
+<script>
+(()=>{
+const D=document,$=(q,r=D)=>[...r.querySelectorAll(q)];
+const rt=$('.route li'),rp=D.createElement('p');rp.className='rtxt';rp.setAttribute('aria-live','polite');rt[0].parentNode.after(rp);
+const go=n=>{rt.forEach((x,i)=>x.classList.toggle('on',i<=n));rp.textContent=rt[n].dataset.d};
+rt.forEach((l,i)=>{l.tabIndex=0;l.setAttribute('role','button');l.onclick=()=>go(i);l.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();go(i)}}});go(0);
+const tabs=(host,names,ps)=>{const w=D.createElement('div');w.className='chips';const sh=i=>{[...w.children].forEach((b,j)=>b.classList.toggle('on',i==j));ps.forEach((p,j)=>p.hidden=i!=j)};names.forEach((n,i)=>{const b=D.createElement('button');b.type='button';b.textContent=n;b.onclick=()=>sh(i);w.append(b)});host.before(w);sh(0)};
+const u=D.querySelector('#c ul'),L=[...u.children],cp=L.map(l=>{const p=D.createElement('div');p.className='pnl';p.innerHTML=l.innerHTML.replace(/<strong>.*?<\/strong>\s*/,'');return p});
+u.after(...cp);tabs(u,L.map(l=>l.firstChild.textContent.replace(':','')),cp);u.hidden=true;
+const dp=$('#d h3').filter(x=>/^\d\./.test(x.textContent)).map(h=>{const p=D.createElement('div');p.className='pnl';h.before(p);p.append(h);let n=p.nextElementSibling;while(n&&n.classList.contains('row')){const m=n.nextElementSibling;p.append(n);n=m}return p});
+tabs(dp[0],['AI','Zero Trust','Malaysian regulation','Post-quantum'],dp);
+const gp=$('#e .gap'),ct={Minor:0,Moderate:0,Major:0},rd=D.createElement('div');rd.className='ready';rd.innerHTML='<p></p><div class="seg"></div>';
+gp.forEach(g=>{ct[g.textContent]++;const s=D.createElement('i'),r=g.closest('tr');s.className=g.className.slice(4);s.title=r.cells[0].textContent+' ('+g.textContent+')';s.onclick=()=>r.scrollIntoView({block:'center'});rd.lastChild.append(s)});
+rd.firstChild.innerHTML='<strong>Readiness snapshot:</strong> '+ct.Minor+' minor, '+ct.Moderate+' moderate and '+ct.Major+' major gaps across '+gp.length+' requirements. Select a block to jump to its row.';
+D.querySelector('#e .chips').before(rd);
+const tf=D.querySelector('#f table'),fr=[...tf.rows].slice(1),M=['Dec','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov'],S=[[0,0],[1,2],[2,4],[3,5],[6,6],0,[6,8],[8,8],[6,9],[9,11],[9,11]];
+const gt=D.createElement('div');gt.className='gantt';gt.innerHTML='<div><span>Dec 2026 to Nov 2027</span>'+M.map(m=>'<em>'+m+'</em>').join('')+'</div>';
+const bars=[];
+S.forEach((v,i)=>{if(!v)return;const d=D.createElement('div'),sp=D.createElement('span'),b=D.createElement('b');sp.textContent=fr[i].cells[0].textContent;b.style.gridColumn=(v[0]+2)+'/'+(v[1]+3);b.title=fr[i].cells[3].textContent+' (select to mark done)';b.onclick=()=>fr[i].querySelector('input').click();d.append(sp,b);gt.append(d);bars.push([b,fr[i]])});
+const sy=()=>bars.forEach(([b,r])=>b.classList.toggle('done',r.classList.contains('done')));
+tf.addEventListener('change',sy);sy();D.querySelector('#f .scroll').before(gt);
+})();
+</script>
+<script>
+(()=>{
+const D=document,$=(q,r=D)=>[...r.querySelectorAll(q)],ic=(n,c='')=>'<svg class="i '+c+'" aria-hidden="true"><use href="#i-'+n+'"/></svg>';
+const put=(q,names,c,pos='afterbegin')=>$(q).forEach((e,i)=>names[i]&&e.insertAdjacentHTML(pos,ic(names[i],c)));
+put('section h2',['u','cp','sh','tr','ba','fl','pn','fo'],'hi','beforeend');
+put('.facts dt',['bu','co','ca','cap']);
+put('.route li',['cap','co','ky','sc'],'ri');
+put('.m',['co','db','co','co','gl','tm']);
+put('#b tr:first-child th',['','sc','bg','lp']);
+put('#b tr:not(:first-child)>th',['tg','ls','co','us','aw','bu','tr']);
+put('#c .chips button',['lk','ky','sv','db','bg']);
+put('#d .chips button',['cpu','id','sl','at']);
+put('#theme',['ha']);
+$('.slot').forEach(f=>f.insertAdjacentHTML('afterbegin',ic('im','si')));
+})();
+</script>
+<script>
+(()=>{
+const D=document,R=D.documentElement,$=(q,r=D)=>[...r.querySelectorAll(q)];
+const h=D.querySelector('header');
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+h.addEventListener('pointermove',e=>{const r=h.getBoundingClientRect();h.style.setProperty('--w',Math.round(500+300*(e.clientX-r.left)/r.width));h.style.setProperty('--wd',Math.round(88+12*(e.clientY-r.top)/r.height)+'%')});
+h.addEventListener('pointerleave',()=>{h.style.removeProperty('--w');h.style.removeProperty('--wd')})}
+delete R.dataset.font;try{localStorage.removeItem('font')}catch(e){}
+})();
+</script>
+</body>
+</html>
