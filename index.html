@@ -6,8 +6,8 @@
 <title>081465 | Career E-Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Public+Sans:wght@400;600&display=swap">
 <style>
-:root{--bg:#eef1f5;--panel:#fff;--ink:#14233a;--mute:#566478;--rule:#d5dce5;--acc:#1f5fbf;--tint:#e9eff7;--slot:#f7f9fc;--g1:#2f7d4f;--g2:#a8660a;--g3:#b3261e}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d141d;--panel:#141e2b;--ink:#e6edf5;--mute:#9fb0c3;--rule:#2a3a4d;--acc:#8ab8ff;--tint:#1a2636;--slot:#101a26;--g1:#6fcf97;--g2:#f2b45a;--g3:#ff8b84}}:root[data-theme=dark]{--bg:#0d141d;--panel:#141e2b;--ink:#e6edf5;--mute:#9fb0c3;--rule:#2a3a4d;--acc:#8ab8ff;--tint:#1a2636;--slot:#101a26;--g1:#6fcf97;--g2:#f2b45a;--g3:#ff8b84}
+:root{--bg:#eef1f5;--panel:#fff;--ink:#14233a;--mute:#475569;--rule:#d5dce5;--acc:#1f5fbf;--tint:#e9eff7;--slot:#f7f9fc;--g1:#2a6f46;--g2:#94590a;--g3:#b3261e;--done:.72}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d141d;--panel:#141e2b;--ink:#e6edf5;--mute:#9fb0c3;--rule:#2a3a4d;--acc:#8ab8ff;--tint:#1a2636;--slot:#101a26;--g1:#6fcf97;--g2:#f2b45a;--g3:#ff8b84;--done:.55}}:root[data-theme=dark]{--bg:#0d141d;--panel:#141e2b;--ink:#e6edf5;--mute:#9fb0c3;--rule:#2a3a4d;--acc:#8ab8ff;--tint:#1a2636;--slot:#101a26;--g1:#6fcf97;--g2:#f2b45a;--g3:#ff8b84;--done:.55}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -68,7 +68,7 @@ section table tr:hover>td{background:var(--tint)}
 .prog div{height:100%;width:0;background:var(--g1);transition:width .4s}
 td label{display:flex;gap:.5rem;align-items:flex-start;cursor:pointer}
 td input{margin-top:.3rem}
-tr.done td{opacity:.55}
+tr.done td{opacity:var(--done,.55)}
 dialog{border:0;padding:0;background:transparent;max-width:94vw;overflow:visible}
 dialog::backdrop{background:rgba(8,13,24,.82);backdrop-filter:blur(3px)}
 dialog img{display:block;max-width:94vw;max-height:92vh;border-radius:10px;background:#fff;box-shadow:0 24px 64px rgba(0,0,0,.5);cursor:zoom-out}
@@ -84,7 +84,7 @@ h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",Ro
 section{border-radius:12px}h2{font-size:1.6rem}.k{border-radius:50%;background:var(--acc);color:var(--panel)}
 header{background:linear-gradient(135deg,#0b1a35,#17408f);color:#fff;border-radius:14px;padding:2rem 2rem 1.6rem;margin:0 0 1.5rem}
 header h1{font-size:2.6rem;font-weight:800;line-height:1.1;margin:0 0 .6rem}
-header .lead{color:#dbe6f8}header .note,header dt{color:#b3c4e0}header dd{color:#fff}header .facts div{border-top-color:rgba(255,255,255,.4)}
+header .lead{color:#dbe6f8}header .note{color:#b3c4e0}header .facts dt{color:#c7d5ec}header dd{color:#fff}header .facts div{border-top-color:rgba(255,255,255,.4)}
 .route{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:1.4rem 0 .4rem}
 .route li{position:relative;flex:none;border:0;background:none;padding:1.2rem .9rem 0 0;cursor:pointer;color:#b3c4e0;font-size:.92rem;transform:none!important}
 .route li strong{display:block;color:#fff;font-size:1rem}.route br{display:none}
@@ -93,7 +93,7 @@ header .lead{color:#dbe6f8}header .note,header dt{color:#b3c4e0}header dd{color:
 .route li.on::before,.route li.on::after{background:#7fb0ff}.route li:focus-visible{outline-color:#fff}
 .rtxt{margin:.7rem 0 0;padding:.7rem 1rem;border-radius:8px;background:rgba(255,255,255,.12);color:#fff;max-width:none}
 .scroll{border:1px solid var(--rule);border-radius:10px}
-#b tr:first-child th:nth-child(2){background:var(--acc);color:var(--panel)}#b tr:first-child th:nth-child(2)::after{content:" (my choice)";font-weight:400}
+#b tr:first-child th:nth-child(2){background:var(--acc);color:var(--panel)}#b tr:first-child th:nth-child(2)::after{content:" (My Choice)";font-weight:400}
 .pnl{border-left:4px solid var(--acc);background:var(--tint);border-radius:0 8px 8px 0;padding:.5rem 1.1rem .8rem;margin:.5rem 0 1rem}
 .pnl::first-letter{text-transform:uppercase}.pnl>h3{margin:.6rem 0 .4rem}.pnl>p{max-width:none}
 .meters{display:grid;grid-template-columns:repeat(auto-fill,minmax(13rem,1fr));gap:.7rem 1.4rem;margin:.5rem 0 1rem}
@@ -108,7 +108,7 @@ header .lead{color:#dbe6f8}header .note,header dt{color:#b3c4e0}header dd{color:
 @media print{.pnl[hidden]{display:block!important}.chips{display:none}header{background:none}header *{color:#14233a!important}}
 .i{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2em;flex:none}
 header{position:relative}.art{position:absolute;right:1.6rem;top:1.2rem;width:8.5rem;height:auto}
-@media(min-width:48rem){header h1{margin-right:9.5rem}}@media(max-width:48rem){.art{display:none}}
+@media(min-width:48rem){header h1{margin-right:9.5rem}}@media(width<48rem){.art{display:none}}
 .hi{margin-left:auto;width:1.9rem;height:1.9rem;color:var(--acc);opacity:.8}
 .ri{display:block;width:1.5rem;height:1.5rem;margin-bottom:.35rem;color:#7fb0ff}
 .chips button,#theme{display:inline-flex;align-items:center;gap:.4rem}
@@ -137,8 +137,15 @@ th{background:var(--tint);background:color-mix(in srgb,var(--sc) 10%,var(--panel
 .m i::before,.gantt b{background:var(--sc)}.gantt b.done{background:var(--g1)}.m .i{color:var(--sc)}
 .write{border:1px dashed color-mix(in srgb,var(--sc) 45%,var(--rule));background:color-mix(in srgb,var(--sc) 5%,var(--panel));border-radius:10px}
 header{background:linear-gradient(120deg,#1e1b4b,#3730a3 48%,#0e7490)}
-header h1{font-size:clamp(1.55rem,5vw,2.6rem);font-weight:650;font-stretch:var(--wd,100%);line-height:1.12;transition:font-weight .25s,font-stretch .12s}header h1:hover{font-weight:800}
-@media(min-width:48rem){header h1 span{display:block;white-space:nowrap}}
+/* Name effect: bolder on hover, and the letters get narrower as the pointer moves right along the name (JS sets --wd on the h1).
+   The name is sized from the space it really has next to the shield, so it fits in every state and never shifts the layout. */
+header{container-type:inline-size}
+header h1{font-size:clamp(1.55rem,5vw,2.6rem);font-weight:650;font-stretch:100%;line-height:1.12;transition:font-weight .3s ease,font-stretch .2s ease-out}
+@media(min-width:48rem){header h1 span{display:block}}
+/* 14.6 = width of the longest name line in em at its widest (weight 800, width 100%), plus a little room */
+@supports (width:1cqi){@media(min-width:48rem){header h1{font-size:clamp(1.55rem,calc((100cqi - 9.5rem)/14.6),2.6rem)}}}
+@media(min-width:48rem) and (hover:hover) and (pointer:fine){header h1:hover{font-weight:800;font-stretch:var(--wd,100%)}}
+@media(prefers-reduced-motion:reduce){header h1{transition:none}}
 .route li:nth-child(1){--rc:#67e8f9}.route li:nth-child(2){--rc:#5eead4}.route li:nth-child(3){--rc:#bef264}.route li:nth-child(4){--rc:#fde047}
 .route li::after{border-color:var(--rc)}.route li.on::before,.route li.on::after{background:var(--rc)}.ri{color:var(--rc)}
 .art g:first-child{stroke:#67e8f9}.art g:last-child{fill:#67e8f9}
@@ -161,6 +168,7 @@ table tr:last-child>*{border-bottom:0}
 th .i{opacity:.7}
 #a p:has(>strong:first-child),#c>p:has(>strong:first-child){display:grid;grid-template-columns:12rem minmax(0,1fr);gap:.2rem 1rem;max-width:52rem;margin:0;padding:.7rem 0;border-top:1px solid var(--rule)}
 #a p>strong:first-child,#c>p>strong:first-child{color:var(--mute);font-weight:600}
+#c>p:has(>strong:first-child){grid-template-columns:auto minmax(0,1fr);column-gap:.4rem}
 #g .write{border:0;border-left:3px solid var(--ac);border-radius:0 12px 12px 0;background:color-mix(in srgb,var(--ac) 5%,var(--panel));padding:1rem 1.25rem;margin:.4rem 0 1.25rem}
 /* evidence galleries: one frame size for every screenshot, captions on one line of sight */
 h3:has(+.slots){margin:2.4rem 0 1rem;padding-top:1.5rem;border-top:1px solid var(--rule)}
@@ -443,10 +451,12 @@ $('.slot').forEach(f=>f.insertAdjacentHTML('afterbegin',ic('im','si')));
 <script>
 (()=>{
 const D=document,R=D.documentElement,$=(q,r=D)=>[...r.querySelectorAll(q)];
-const h=D.querySelector('header');
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
-h.addEventListener('pointermove',e=>{const r=h.getBoundingClientRect();h.style.setProperty('--wd',Math.round(88+12*(e.clientY-r.top)/r.height)+'%')});
-h.addEventListener('pointerleave',()=>{h.style.removeProperty('--wd')})}
+/* Name effect: pointer position along the name sets its width (100% at the left end, 88% at the right end) */
+const n=D.querySelector('header h1'),ok=matchMedia('(min-width:48rem) and (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)');
+let raf=0,t=0;
+const paint=()=>{raf=0;n.style.setProperty('--wd',(100-12*t).toFixed(1)+'%')};
+n.addEventListener('pointermove',e=>{if(!ok.matches||e.pointerType==='touch')return;const r=n.getBoundingClientRect();t=Math.min(1,Math.max(0,(e.clientX-r.left)/r.width));if(!raf)raf=requestAnimationFrame(paint)});
+n.addEventListener('pointerleave',()=>{cancelAnimationFrame(raf);raf=0;n.style.removeProperty('--wd')});
 delete R.dataset.font;try{localStorage.removeItem('font')}catch(e){}
 })();
 </script>
